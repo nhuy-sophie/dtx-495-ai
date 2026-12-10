@@ -14,7 +14,7 @@ It is for the **valuation analyst**. They review the flags, collect any missing 
 
 - In: `sources/sales-comps.csv`, `sources/settings.yaml`
 - Out: `outputs/screened-comps.csv`, `outputs/audit-report.md`
-- Done when: `outputs/screened-comps.csv` has one flag and reason per row plus a footer, `outputs/audit-report.md` is written, and all 5 standards pass against the answer key.
+- Done when: `outputs/screened-comps.csv` has one flag and reason per row plus a footer, `outputs/audit-report.md` is written, and all 5 standards pass against the expected results in `test-data/README.md`.
 - Left for later: collecting missing data and the sale-leaseback call (done by hand by calling deal parties); the senior valuer and reviewer steps (they start only after the analyst approves the sheet).
 
 ## Team

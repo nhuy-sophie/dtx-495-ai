@@ -1,4 +1,4 @@
-# Milestone 2 Draft: System Design
+# Milestone 2 Final: System Design
 
 **Name: Analyst**
 
@@ -60,7 +60,7 @@
 | :---- | :---- |
 | **Used by** | comp-screener |
 | **What it's for** | Giving each comp a flag and a reason from the written rules, with thresholds read from settings.yaml  |
-| **The steps or rules** | **Flag assignment** Red if any: Stake is a number other than 100%; size type is not SF; \$/SF differs from price ÷ size by 1% or more; price, size or \$/SF is zero or negative.  Yellow if any: a required field (Source, Date, Address, Price, Size, \$/SF, Stake) is blank or isn't a number where one is expected; the row is a portfolio sale; \$/SF is above 1.5× or below 0.6× the list median; the date is more than 1 year old or in the future.  Green only if no red or yellow rule applies. Each row gets one flag, the worst one that applies. A value in a required field that isn't a number where one is expected is Yellow even if it also fails a Red rule (for example, Stake 'n/a').   **Red reasons** include the rule that failed, the exact wrong value, and the expected value.  **Yellow reasons** include the rule that failed, the exact flagged value, and why it's a problem. If several rules failed, report all reasons for the worst color.  **Columns:** all original input columns unchanged, plus Flag, Reason, and an empty Analyst Comment column.  **Footer:** settings file and version, run date and time in the format YYYY-MM-DD HH:MM, comp-checks version, and confirmation that no input values were changed. |
+| **The steps or rules** | **Version: 1.0.** The screener reads each threshold from settings.yaml (price_per_sf_tolerance_percent, outlier_high_multiple, outlier_low_multiple, max_age_months); the numbers written in these rules (1%, 1.5×, 0.6×, 12 months) are the current values from that file.  **Flag assignment** Red if any: Stake is a number other than 100%; size type is not SF; \$/SF differs from price ÷ size by 1% or more; price, size or \$/SF is zero or negative.  Yellow if any: a required field (Source, Date, Address, Price, Size, \$/SF, Stake) is blank or isn't a number where one is expected; the row is a portfolio sale; \$/SF is above 1.5× or below 0.6× the list median; the date is more than 1 year old or in the future.  Green only if no red or yellow rule applies. Each row gets one flag, the worst one that applies. A value in a required field that isn't a number where one is expected is Yellow even if it also fails a Red rule (for example, Stake 'n/a').   **Red reasons** include the rule that failed, the exact wrong value, and the expected value.  **Yellow reasons** include the rule that failed, the exact flagged value, and why it's a problem. If several rules failed, report all reasons for the worst color.  **Columns:** all original input columns unchanged, plus Flag, Reason, and an empty Analyst Comment column.  **Footer:** settings file and version, run date and time in the format YYYY-MM-DD HH:MM, comp-checks version 1.0, and confirmation that no input values were changed. |
 | **Where the know-how came from** | Rule 1: Research logs \#1, \#3 (IAAO), \#4 (Valuing Real Estate ch. 26), \#5, \#6; Groupmate 1's and Groupmate 2's feedback. Date rule (more than 1 year old): Fannie Mae Selling Guide B4-1.3-08 (comps should have closed within the last 12 months) and IAAO Standard on Ratio Studies §4.4 (sales period ideally no more than one year). Outlier rule (1.5× and 0.6× the median): my own screening line. IAAO says to identify outliers, scrutinize them, and only then trim, which is why mine go to yellow for the analyst to review instead of being removed. I found no published multiple, so I'll test the line against my planted rows in Milestone 4\. \$/SF match rule (1%): my own rounding allowance. A reported \$/SF should equal price ÷ size apart from rounding, and I found no published tolerance.  Rule 2: Standard 1; Instructor's red-comps question.  Rule 3: Standard 1; Groupmate 3's feedback. Rule 4: Research log \#6; Standard 3\.  Rule 5: Standards 3 and 5; research log \#6. |
 
 ### Skill 2: comp-audit 
@@ -87,6 +87,8 @@
 *Paste the view link to your course board. Your system map is in section 7\. Test the link in a private browser window.*
 
 **Board link:**
+
+Link is in the Google Doc version.
 
 ## Part 6: My first path
 
