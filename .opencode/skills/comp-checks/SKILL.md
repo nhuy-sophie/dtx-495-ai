@@ -11,8 +11,12 @@ The screener reads each threshold from `sources/settings.yaml` (`price_per_sf_to
 
 **Red reasons** include the rule that failed, the exact wrong value, and the expected value.
 
-**Yellow reasons** include the rule that failed, the exact flagged value, and why it's a problem. If several rules failed, report all reasons for the worst color.
+**Yellow reasons** include the rule that failed, the exact flagged value, and why it's a problem.
 
-**Columns:** all original input columns unchanged, plus Flag, Reason, and an empty Analyst Comment column.
+Only say a field is blank or not a number if that cell is actually empty or non-numeric in sources/sales-comps.csv. Never list a field that has a value.
 
-**Footer:** settings file and version, run date and time in the format YYYY-MM-DD HH:MM, comp-checks version 1.0, and confirmation that no input values were changed.
+For **Red reasons** and **Yellow reasons**: if a row trips more than one rule, the Reason must name EVERY rule it tripped, each with the rule, the exact value and the expected value, separated by semicolons — not only the first or worst-ranked one. Example for a row with $/SF 0.00, price 7,360,000, size 64,000: "$/SF is zero (0.00, must be above 0); $/SF doesn't match price ÷ size (0.00, expected 115.00)".
+
+**Columns:** all original input columns unchanged, plus Flag, Reason, and an empty Analyst Comment column. When writing the CSV, always wrap the Reason in double quotes, and wrap any other value that contains a comma in double quotes, so a comma never splits a column.
+
+**Footer:** the run date and time is given in the prompt. Write it exactly as YYYY-MM-DD HH:MM. Never make one up. If none is given, write "run time not provided". Write each footer line so it has no unquoted comma: wrap it in double quotes or avoid the comma, for example "Settings file: sources/settings.yaml (version 1.0)".

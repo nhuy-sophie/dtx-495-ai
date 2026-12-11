@@ -1,110 +1,62 @@
-# Audit Report — drafts/screened-comps.csv
+# Audit Report — Screened Comp Sheet
 
-- Sheet audited: `drafts/screened-comps.csv` (comp-screener work in progress)
-- Compared against: `sources/sales-comps.csv` (header + 25 data rows, C01–C25)
-- Rules and thresholds: `sources/settings.yaml`, version 1.0 (stake 100%, size type SF, $/SF tolerance 1%, outliers 1.5× / 0.6× median, max age 12 months)
-- Audit date: 2026-12-10
-- Mode: report only — no flag, value, reason, source or input was edited.
+**Auditor:** comp-auditor
+**Input checked:** `drafts/screened-comps.csv`
+**Sources used:** `sources/sales-comps.csv`, `sources/settings.yaml`
+**Analysis date:** 2026-12-11
 
-## 1. Exactly one Flag per comp — PASS
+## Scope and method
+Re-ran every flag rule independently from `sources/sales-comps.csv` and `sources/settings.yaml` only (not from the screener's Reason text), applied to all 25 comps (C01–C25), and compared each expected flag with the Flag in the screened sheet. Also checked column integrity, Analyst Comment, row count, original-column preservation, and the footer.
 
-25 comps, 25 Flag values, one per row:
+Settings applied (from `settings.yaml` v1.0): stake 100%; size type SF; $/SF tolerance 1%; outlier high 1.5× / low 0.6×; max age 12 months; required fields Source, Sale Date, Address, Price, Size, $/SF, Stake. Run date from the footer: 2026-12-11.
 
-- Green: 12 (C01–C10, C24, C25)
-- Yellow: 8 (C11, C17, C18, C19, C20, C21, C22, C23)
-- Red: 5 (C12, C13, C14, C15, C16)
+Median of the valid $/SF values = 115.00 (consistent with the bound values in the screened sheet: 172.50 = 1.5 × 115.00 and 69.00 = 0.6 × 115.00). Outlier bounds: high 172.50, low 69.00.
 
-No missing, duplicated or multi-valued flags.
+## Findings
 
-## 2. Reasons on Red/Yellow rows and quoted values — PASS
+### 1. Flags — independent re-run vs screened sheet (rows C01–C25)
+Every comp carries exactly one Flag. The independently re-computed flag matches the screened Flag for all 25 rows:
 
-All 13 Red/Yellow rows have a one-line Reason, and every value quoted in a Reason matches that comp's row:
+- Green (correct): C01–C10, C24, C25
+- Yellow (correct): C11 (portfolio), C17 (Price/$SF blank + portfolio), C18 (Source blank), C19 (Stake not a number), C20 (date > 12 months), C21 (date in future), C22 ($/SF above 1.5× median), C23 ($/SF below 0.6× median)
+- Red (correct): C12 (stake 50%), C13 (size type Units), C14 ($/SF mismatch), C15 ($/SF mismatch), C16 ($/SF zero + mismatch)
 
-| Comp | Flag | Quoted in Reason | Matches row |
-|---|---|---|---|
-| C11 | Yellow | Portfolio Sale = Y | Yes |
-| C12 | Red | Stake 50%, expected 100% | Yes |
-| C13 | Red | Size Type Units, expected SF | Yes |
-| C14 | Red | $/SF 113.30; Price/Size 11,000,000 / 100,000 = 110.00; 3.00% | Yes |
-| C15 | Red | $/SF 116.40; Price/Size 8,050,000 / 70,000 = 115.00; 1.22% | Yes |
-| C16 | Red | $/SF 0.00; 7,360,000 / 64,000 = 115.00 | Yes |
-| C17 | Yellow | Price blank, $/SF blank, Portfolio Sale = Y | Yes |
-| C18 | Yellow | Source blank | Yes |
-| C19 | Yellow | Stake n/a | Yes |
-| C20 | Yellow | Sale Date 2025-03-14, run date 2026-12-10 | Yes |
-| C21 | Yellow | Sale Date 2027-02-01, future vs run date 2026-12-10 | Yes |
-| C22 | Yellow | $/SF 210.00, 1.5 × 115.00 = 172.50 | Yes |
-| C23 | Yellow | $/SF 48.00, 0.6 × 115.00 = 69.00 | Yes |
+No `"Possible wrong flag"` findings.
 
-Arithmetic in the reasons also checks out (C14: 3.30 / 110.00 = 3.00%; C15: 1.40 / 115.00 = 1.22%; C22: 172.50; C23: 69.00).
+### 2. Reason completeness
+Every Red and Yellow Reason names every rule that row tripped:
+- C16 names both the zero $/SF and the $/SF mismatch.
+- C17 names Price blank, $/SF blank, and portfolio sale.
+- All other Red/Yellow rows trip a single rule and name it.
 
-## 3. Re-run of the required rule subset — PASS (no wrong flags)
+No `"Reason incomplete"` findings.
 
-Subset re-run per comp: Price, Size and $/SF > 0; $/SF = Price ÷ Size within 1%; Stake = 100%; Size Type = SF; all required fields present on Green rows.
+### 3. Reason accuracy (blank / not-a-number claims)
+- C17: Reason says Price and $/SF are blank. In `sales-comps.csv`, both fields are empty. Confirmed correct.
+- C18: Reason says Source is blank. In the input, Source is empty. Confirmed correct.
+- C19: Reason says Stake is not a number. In the input, Stake = `n/a`. Confirmed correct.
+- C16: Reason says $/SF is zero. In the input, $/SF = `0.00`. Confirmed correct.
 
-| Comp | Price | Size | $/SF | Price ÷ Size | Diff | Stake | Size Type | Screener | Recheck | Result |
-|---|---|---|---|---|---|---|---|---|---|---|
-| C01 | 9,240,000 | 84,000 SF | 110.00 | 110.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C02 | 13,800,000 | 120,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C03 | 7,800,000 | 65,000 SF | 120.00 | 120.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C04 | 16,500,000 | 150,000 SF | 110.00 | 110.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C05 | 11,270,000 | 98,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C06 | 8,280,000 | 72,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C07 | 12,100,000 | 110,000 SF | 110.00 | 110.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C08 | 6,720,000 | 56,000 SF | 120.00 | 120.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C09 | 15,525,000 | 135,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C10 | 10,350,000 | 90,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Green | Green | Agrees |
-| C11 | 23,100,000 | 210,000 SF | 110.00 | 110.00 | 0% | 100% | SF | Yellow | Subset clean; Yellow comes from the portfolio-sale rule (Portfolio Sale = Y) | Agrees |
-| C12 | 9,200,000 | 80,000 SF | 115.00 | 115.00 | 0% | 50% | SF | Red | Red (stake not 100%) | Agrees |
-| C13 | 2,340,000 | 18 Units | 130,000.00 | 130,000.00 | 0% | 100% | Units | Red | Red (size type not SF) | Agrees |
-| C14 | 11,000,000 | 100,000 SF | 113.30 | 110.00 | 3.00% | 100% | SF | Red | Red ($/SF mismatch ≥ 1%) | Agrees |
-| C15 | 8,050,000 | 70,000 SF | 116.40 | 115.00 | 1.22% | 100% | SF | Red | Red ($/SF mismatch ≥ 1%) | Agrees |
-| C16 | 7,360,000 | 64,000 SF | 0.00 | 115.00 | — | 100% | SF | Red | Red ($/SF not > 0) | Agrees |
-| C17 | blank | 140,000 SF | blank | n/a | n/a | 100% | SF | Yellow | Subset not computable (Price/$/SF blank); Yellow from required-field rule, plus portfolio sale | Agrees |
-| C18 | 10,120,000 | 88,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Yellow | Subset clean; Yellow from required-field rule (Source blank) | Agrees |
-| C19 | 8,740,000 | 76,000 SF | 115.00 | 115.00 | 0% | n/a | SF | Yellow | Numeric stake check not computable (Stake n/a); Yellow from required-field-is-not-a-number rule | Agrees |
-| C20 | 10,925,000 | 95,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Yellow | Subset clean; Yellow from date-age rule | Agrees |
-| C21 | 6,900,000 | 60,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Yellow | Subset clean; Yellow from future-date rule | Agrees |
-| C22 | 10,500,000 | 50,000 SF | 210.00 | 210.00 | 0% | 100% | SF | Yellow | Subset clean; Yellow from high-outlier rule (210.00 > 172.50) | Agrees |
-| C23 | 6,240,000 | 130,000 SF | 48.00 | 48.00 | 0% | 100% | SF | Yellow | Subset clean; Yellow from low-outlier rule (48.00 < 69.00) | Agrees |
-| C24 | 10,580,000 | 92,000 SF | 115.40 | 115.00 | 0.35% | 100% | SF | Green | Green (0.35% < 1% tolerance) | Agrees |
-| C25 | 11,500,000 | 100,000 SF | 115.00 | 115.00 | 0% | 100% | SF | Green | Green | Agrees |
+No `"Reason wrong"` findings.
 
-No `Possible wrong flag` lines: no recheck result differs from the screener's Flag.
+### 4. Column integrity and Analyst Comment
+- All 25 data rows have the same number of columns (14) as the header, including rows with quoted embedded commas (C11, C16, C17) and rows with trailing empty fields.
+- Analyst Comment is empty on every data row.
 
-Two judgement notes, neither a wrong flag:
-- C19 — Stake `n/a` cannot be re-run numerically, so the 100% stake check is inconclusive; flagging it Yellow under the "required field is not a number" rule (rather than Red) is consistent with the settings, since the value is unknown rather than a confirmed partial stake.
-- C24 — $/SF 115.40 against Price ÷ Size of 115.00 is a 0.35% difference, inside the 1% tolerance, so Green is correct.
+No `"Row N: columns split or Analyst Comment not empty"` findings.
 
-Also checked against the list median used for the outlier rules: the $/SF values in C01–C25 (blanks excluded) give a median of 115.00, matching the median cited in the C22 and C23 reasons.
+### 5. Row count and original column preservation
+- `screened-comps.csv` has 25 data rows (C01–C25) — the same count as `sources/sales-comps.csv`.
+- Every original column (Comp ID, Source, Sale Date, Address, City, Size, Size Type, Price, $/SF, Stake, Portfolio Sale) is identical to the input for every row. No values were changed.
 
-## 4. Row count and original-column integrity — PASS
+### 6. Footer
+- Settings file and version: `Settings file: sources/settings.yaml (version 1.0)` ✓
+- Run date and time: `2026-12-11 11:01` — format YYYY-MM-DD HH:MM, includes HH:MM ✓
+- comp-checks version: `comp-checks version: 1.0` ✓
+- No-changes confirmation: `No input values were changed` ✓
+- No footer line contains an unquoted comma ✓
 
-- `sources/sales-comps.csv`: 25 data rows (C01–C25). `drafts/screened-comps.csv`: 25 data rows (C01–C25), plus header and 4 footer lines. Comp IDs present exactly once each, in the same order.
-- All 11 original columns are identical to the input, in the same order and without a single character changed: Comp ID, Source, Sale Date, Address, City, Size, Size Type, Price, $/SF, Stake, Portfolio Sale.
-- Blank and non-numeric entries were preserved as-is, not filled in or cleaned:
-  - C17 — Price and $/SF blank.
-  - C18 — Source blank.
-  - C19 — Stake `n/a`.
-  - C12 — Stake `50%` left as 50%.
-  - C13 — Size Type `Units`, Size 18.
-  - C16 — $/SF `0.00`.
-  - C20 — Sale Date 2025-03-14; C21 — Sale Date 2027-02-01.
-- Output adds only the expected columns: Flag, Reason, Analyst Comment. Analyst Comment is empty on every row.
-
-## 5. Footer — PASS
-
-| Required element | Found |
-|---|---|
-| Settings file and version | `sources/settings.yaml (version 1.0)` — matches settings.yaml version 1.0 |
-| Run date and time in YYYY-MM-DD HH:MM | `2026-12-10 21:28` |
-| Comp-checks version | `1.0` |
-| No-changes confirmation | `No input values were changed` |
-
-## Result
-
-**No problems found.**
-
-All five checks pass: one flag per comp, reasons present and accurate on every Red/Yellow row, the required rule subset re-runs to the same flag on all 25 rows, row count and all original column values (including blanks and `n/a`) match the input exactly, and the footer is complete with the date/time in the required format.
+## Conclusion
+No problems found.
 
 No files other than audit-report.md were changed.
