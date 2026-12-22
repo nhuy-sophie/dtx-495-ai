@@ -1,0 +1,1182 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <text id="1:2" name="Systems Thinking and AI Agents: Course Board" x="0" y="-900" width="3228" height="169" />
+  <text id="1:3" name="Everything you build in this course lives on this one board. The left column has the templates. The middle column shows the same steps done for the Riverbend Daily newsroom you ran in class. The right column shows Maya, a made-up student, doing the assignments. Work top to bottom." x="0" y="-700" width="15200" height="48" />
+  <text id="1:4" name="Templates" x="0" y="-420" width="493" height="116" />
+  <text id="1:5" name="Templates run top to bottom, in the order you&#39;ll use them: name your problem space, map the people and the work, find your inputs, look below the surface, draw the workflow, then turn it into an agent system." x="0" y="-290" width="4400" height="39" />
+  <text id="1:6" name="Example: The Riverbend Daily Newsroom" x="5400" y="-420" width="1919" height="116" />
+  <text id="1:7" name="One example, start to finish: the newsroom you ran in class, mapped with the same templates. It&#39;s made up. Read top to bottom." x="5400" y="-290" width="4400" height="39" />
+  <section id="1:8" name="Key Terms" x="0" y="0" width="4400" height="1354">
+    <text id="1:9" name="Key Terms" x="80" y="68" width="451" height="107" />
+    <text id="1:10" name="The words this board uses, and what they mean. Come back here when a term is new." x="80" y="187" width="4240" height="39" />
+    <frame id="1:11" name="Frame" x="80" y="286" width="1030" height="217">
+      <text id="1:12" name="THE PROBLEM" x="36" y="32" width="958" height="24" />
+      <text id="1:13" name="System" x="36" y="70" width="958" height="39" />
+      <text id="1:14" name="Parts connected in a way that produces the same kind of result, again and again" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:15" name="Frame" x="1150" y="286" width="1030" height="217">
+      <text id="1:16" name="THE PROBLEM" x="36" y="32" width="958" height="24" />
+      <text id="1:17" name="Problem space" x="36" y="70" width="958" height="39" />
+      <text id="1:18" name="An area where people have a job to get done, and it doesn&#39;t go as well as it could" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:19" name="Frame" x="2220" y="286" width="1030" height="217">
+      <text id="1:20" name="THE PROBLEM" x="36" y="32" width="958" height="24" />
+      <text id="1:21" name="Stakeholder" x="36" y="70" width="958" height="39" />
+      <text id="1:22" name="Anyone who has the problem, does part of the work, is affected by the result, or sets the rules" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:23" name="Frame" x="3290" y="286" width="1030" height="186">
+      <text id="1:24" name="THE PROBLEM" x="36" y="32" width="958" height="24" />
+      <text id="1:25" name="Human system" x="36" y="70" width="958" height="39" />
+      <text id="1:26" name="How people get the work done today, before any AI is involved" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:27" name="Frame" x="80" y="543" width="1030" height="186">
+      <text id="1:28" name="THE WORK" x="36" y="32" width="958" height="24" />
+      <text id="1:29" name="Input" x="36" y="70" width="958" height="39" />
+      <text id="1:30" name="Information the work needs, like a press release or a set of notes" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:31" name="Frame" x="1150" y="543" width="1030" height="217">
+      <text id="1:32" name="THE WORK" x="36" y="32" width="958" height="24" />
+      <text id="1:33" name="Source" x="36" y="70" width="958" height="39" />
+      <text id="1:34" name="Where an input comes from: typed in, a file export, a web page, an API, or a closed system" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:35" name="Frame" x="2220" y="543" width="1030" height="186">
+      <text id="1:36" name="THE WORK" x="36" y="32" width="958" height="24" />
+      <text id="1:37" name="Handoff" x="36" y="70" width="958" height="39" />
+      <text id="1:38" name="The moment work passes from one person or role to the next" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:39" name="Frame" x="3290" y="543" width="1030" height="217">
+      <text id="1:40" name="THE WORK" x="36" y="32" width="958" height="24" />
+      <text id="1:41" name="Rule" x="36" y="70" width="958" height="39" />
+      <text id="1:42" name="Something the work has to follow, like the fact sheet wins when sources disagree" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:43" name="Frame" x="80" y="800" width="1030" height="217">
+      <text id="1:44" name="UNDER THE SURFACE" x="36" y="32" width="958" height="24" />
+      <text id="1:45" name="Iceberg" x="36" y="70" width="958" height="39" />
+      <text id="1:46" name="Four levels: the event you see, the pattern behind it, the structure causing it, and the belief underneath" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:47" name="Frame" x="1150" y="800" width="1030" height="217">
+      <text id="1:48" name="UNDER THE SURFACE" x="36" y="32" width="958" height="24" />
+      <text id="1:49" name="Workflow" x="36" y="70" width="958" height="39" />
+      <text id="1:50" name="The steps from start to finish: who does each one, and what moves between them" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:51" name="Frame" x="2220" y="800" width="1030" height="186">
+      <text id="1:52" name="UNDER THE SURFACE" x="36" y="32" width="958" height="24" />
+      <text id="1:53" name="Decision point" x="36" y="70" width="958" height="39" />
+      <text id="1:54" name="A place where someone has to make a call. Some calls stay with a person" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:55" name="Frame" x="3290" y="800" width="1030" height="186">
+      <text id="1:56" name="UNDER THE SURFACE" x="36" y="32" width="958" height="24" />
+      <text id="1:57" name="Outcome" x="36" y="70" width="958" height="39" />
+      <text id="1:58" name="What the system produces, and the standards that make it good" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:59" name="Frame" x="80" y="1057" width="1030" height="186">
+      <text id="1:60" name="THE AGENT SYSTEM" x="36" y="32" width="958" height="24" />
+      <text id="1:61" name="Instructions file" x="36" y="70" width="958" height="39" />
+      <text id="1:62" name="The house rules every agent reads first. In OpenCode, it&#39;s AGENTS.md" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:63" name="Frame" x="1150" y="1057" width="1030" height="186">
+      <text id="1:64" name="THE AGENT SYSTEM" x="36" y="32" width="958" height="24" />
+      <text id="1:65" name="Agent" x="36" y="70" width="958" height="39" />
+      <text id="1:66" name="One role with one job, run by AI, like a reporter or a fact-checker" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:67" name="Frame" x="2220" y="1057" width="1030" height="186">
+      <text id="1:68" name="THE AGENT SYSTEM" x="36" y="32" width="958" height="24" />
+      <text id="1:69" name="Skill" x="36" y="70" width="958" height="39" />
+      <text id="1:70" name="A method any agent can load and follow, like a style guide" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:71" name="Frame" x="3290" y="1057" width="1030" height="217">
+      <text id="1:72" name="THE AGENT SYSTEM" x="36" y="32" width="958" height="24" />
+      <text id="1:73" name="Permissions" x="36" y="70" width="958" height="39" />
+      <text id="1:74" name="What each agent is allowed to do: read files, write files, run commands, or search the web" x="36" y="123" width="958" height="62" />
+    </frame>
+  </section>
+  <section id="1:75" name="Problem Space" x="0" y="1554" width="4400" height="1396">
+    <text id="1:76" name="1. Problem Space" x="80" y="68" width="730" height="107" />
+    <text id="1:77" name="Used in Assignment 1. Name a job people do today that doesn&#39;t go as well as it could." x="80" y="187" width="4240" height="39" />
+    <frame id="1:78" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="1:79" name="FORMULA" x="36" y="32" width="4168" height="24" />
+      <text id="1:80" name="{Who} needs to {get a job done}, but {where it goes wrong}. A system could produce {outcome}." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="1:81" name="Frame" x="80" y="481" width="1030" height="186">
+      <text id="1:82" name="STEP 1" x="36" y="32" width="958" height="24" />
+      <text id="1:83" name="Name who has the problem" x="36" y="70" width="958" height="39" />
+      <text id="1:84" name="Who lives with it today?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:85" name="Frame" x="1150" y="481" width="1030" height="186">
+      <text id="1:86" name="STEP 2" x="36" y="32" width="958" height="24" />
+      <text id="1:87" name="Name the job" x="36" y="70" width="958" height="39" />
+      <text id="1:88" name="What are they trying to get done?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:89" name="Frame" x="2220" y="481" width="1030" height="186">
+      <text id="1:90" name="STEP 3" x="36" y="32" width="958" height="24" />
+      <text id="1:91" name="Name where it goes wrong" x="36" y="70" width="958" height="39" />
+      <text id="1:92" name="What breaks, slows down, or gets missed?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:93" name="Frame" x="3290" y="481" width="1030" height="186">
+      <text id="1:94" name="STEP 4" x="36" y="32" width="958" height="24" />
+      <text id="1:95" name="Name the outcome" x="36" y="70" width="958" height="39" />
+      <text id="1:96" name="What would a working system produce, and for whom?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:97" name="Frame" x="80" y="707" width="4240" height="240">
+      <text id="1:98" name="YOUR PROBLEM SPACE" x="37" y="33" width="4166" height="24" />
+      <text id="1:99" name="Junior valuers need to screen sales comps for each valuation, but screening is done by hand under time pressure, so problem comps like a partial-stake sale slip through. A system could produce a green, yellow, or red flag with a reason for each comp, for the senior valuer to review." x="37" y="71" width="4166" height="36" />
+    </frame>
+    <text id="1:100" name="Quick check: if you can&#39;t name who does this work today and what they produce, keep looking." x="80" y="977" width="4240" height="34" />
+    <frame id="11:583" name="Frame" x="80" y="1051" width="2100" height="265">
+      <text id="11:584" name="YOUR ASSIGNMENT 1 DOC" x="36" y="32" width="2028" height="24" />
+      <text id="11:585" name="Assignment 1: Problem Space Exploration" x="36" y="70" width="2028" height="39" />
+      <text id="11:586" name="This section is the short version. Your full Assignment 1 is a Google Doc: three problem spaces, your lead pick, the people involved, how the work gets done today, the outcome, the AI feasibility check, and your call. Your lead pick is where the rest of this board starts." x="36" y="123" width="2028" height="62" />
+      <text id="11:587" name="Make a copy of the Assignment 1 template ↗" x="36" y="199" width="2028" height="34" />
+    </frame>
+    <frame id="11:588" name="Frame" x="2220" y="1051" width="2100" height="265">
+      <text id="11:589" name="LINK TO YOUR ASSIGNMENT 1 DOC" x="37" y="33" width="2026" height="24" />
+      <text id="11:590" name="https://docs.google.com/document/d/1WK0Kzn13nMg-x4QUW8GexPCsltGen8WD5SKCHEhVC7o/edit?usp=sharing" x="37" y="71" width="2026" height="36" />
+    </frame>
+  </section>
+  <section id="1:101" name="Example 1: Problem Space" x="5400" y="1554" width="4400" height="778">
+    <text id="1:102" name="Example 1: Problem Space" x="80" y="68" width="1125" height="107" />
+    <text id="1:103" name="The newsroom&#39;s problem space, written with the formula." x="80" y="187" width="4240" height="39" />
+    <frame id="1:104" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="1:105" name="FORMULA, FILLED IN" x="36" y="32" width="4168" height="24" />
+      <text id="1:106" name="Editors at the Riverbend Daily need to publish local stories fast, but wrong facts from press releases slip into print. A system could produce fact-checked drafts, ready for the editor to approve." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="1:107" name="Frame" x="80" y="481" width="1030" height="186">
+      <text id="1:108" name="STEP 1" x="36" y="32" width="958" height="24" />
+      <text id="1:109" name="Who has the problem" x="36" y="70" width="958" height="39" />
+      <text id="1:110" name="The editor-in-chief, and the readers who trust the paper" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:111" name="Frame" x="1150" y="481" width="1030" height="186">
+      <text id="1:112" name="STEP 2" x="36" y="32" width="958" height="24" />
+      <text id="1:113" name="The job" x="36" y="70" width="958" height="39" />
+      <text id="1:114" name="Turn press releases and notes into accurate stories, every week" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="1:115" name="Frame" x="2220" y="481" width="1030" height="217">
+      <text id="1:116" name="STEP 3" x="36" y="32" width="958" height="24" />
+      <text id="1:117" name="Where it goes wrong" x="36" y="70" width="958" height="39" />
+      <text id="1:118" name="The press release says Oct 10. The fact sheet says Oct 17. The wrong one gets printed" x="36" y="123" width="958" height="62" />
+    </frame>
+    <frame id="1:119" name="Frame" x="3290" y="481" width="1030" height="186">
+      <text id="1:120" name="STEP 4" x="36" y="32" width="958" height="24" />
+      <text id="1:121" name="The outcome" x="36" y="70" width="958" height="39" />
+      <text id="1:122" name="A fact-checked draft with headline options, for the editor to approve" x="36" y="123" width="958" height="31" />
+    </frame>
+  </section>
+  <section id="2:9" name="Stakeholder Map" x="0" y="4649" width="4400" height="3781">
+    <text id="2:10" name="2. Stakeholder Map" x="80" y="68" width="829" height="107" />
+    <text id="2:11" name="Used in Milestone 1. Everyone involved in your problem, placed by how close they are to it." x="80" y="187" width="4240" height="39" />
+    <frame id="2:12" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="2:13" name="WHAT IT IS" x="36" y="32" width="4168" height="24" />
+      <text id="2:14" name="A map of every person connected to the problem, in four rings. The closer to the center, the closer they are to the problem." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="2:15" name="Frame" x="80" y="481" width="1030" height="186">
+      <text id="2:16" name="RING 1, CENTER" x="36" y="32" width="958" height="24" />
+      <text id="2:17" name="Has the problem" x="36" y="70" width="958" height="39" />
+      <text id="2:18" name="Who feels it most? Usually one person or role" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="2:19" name="Frame" x="1150" y="481" width="1030" height="186">
+      <text id="2:20" name="RING 2" x="36" y="32" width="958" height="24" />
+      <text id="2:21" name="Does part of the work" x="36" y="70" width="958" height="39" />
+      <text id="2:22" name="Who does a step in the work today?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="2:23" name="Frame" x="2220" y="481" width="1030" height="186">
+      <text id="2:24" name="RING 3" x="36" y="32" width="958" height="24" />
+      <text id="2:25" name="Affected by the result" x="36" y="70" width="958" height="39" />
+      <text id="2:26" name="Who feels it when the work goes well or badly?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="2:27" name="Frame" x="3290" y="481" width="1030" height="186">
+      <text id="2:28" name="RING 4, OUTER" x="36" y="32" width="958" height="24" />
+      <text id="2:29" name="Sets the rules" x="36" y="70" width="958" height="39" />
+      <text id="2:30" name="What people, groups, or documents decide how the work must be done?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <shape-with-text id="2:31" x="760" y="747" width="2880" height="2880" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="2:34" x="1120" y="1107" width="2160" height="2160" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="2:37" x="1480" y="1467" width="1440" height="1440" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="2:40" x="1840" y="1827" width="720" height="720" name="ELLIPSE"></shape-with-text>
+    <text id="2:43" name="Sets the rules" x="2065" y="817" width="270" height="48" />
+    <text id="2:44" name="Affected by the result" x="1987" y="1177" width="426" height="48" />
+    <text id="2:45" name="Does part of the work" x="1989" y="1537" width="422" height="48" />
+    <text id="2:46" name="Has the problem" x="2039.5" y="1897" width="321" height="48" />
+    <text id="2:47" name="Add one sticky per person, in the ring where they belong." x="80" y="747" width="700" height="68" />
+    <text id="2:48" name="Quick check: if a ring is empty, ask who else touches this work. If the center has more than two people, you may have two problems." x="80" y="3667" width="4240" height="34" />
+    <sticky id="2002:854" x="1360" y="1587" color="STICKY_YELLOW" width="240" height="240">Client</sticky>
+    <sticky id="2002:862" x="1545" y="1991" color="STICKY_BLUE" width="240" height="240">Market research team</sticky>
+    <sticky id="2002:886" x="910" y="2547" color="STICKY_GRAY_UI3" width="240" height="240">USPAP / RICS</sticky>
+    <sticky id="2002:922" x="2080" y="2067" color="STICKY_GREEN" width="240" height="240">Junior valuer / analyst</sticky>
+    <sticky id="2002:930" x="1615" y="2359" color="STICKY_BLUE" width="240" height="240">Senior valuer</sticky>
+    <sticky id="2002:938" x="2095" y="2599" color="STICKY_BLUE" width="240" height="240">Reviewer</sticky>
+    <sticky id="2002:972" x="1240" y="2359" color="STICKY_YELLOW" width="240" height="240">Lender</sticky>
+    <sticky id="2002:980" x="1855" y="2947" color="STICKY_YELLOW" width="240" height="240">Investors</sticky>
+    <sticky id="2002:988" x="3010" y="2067" color="STICKY_YELLOW" width="240" height="240">Signing valuer</sticky>
+    <sticky id="2002:999" x="2800" y="1467" color="STICKY_YELLOW" width="240" height="240">Attorneys</sticky>
+    <sticky id="2002:1007" x="1305" y="3027" color="STICKY_GRAY_UI3" width="240" height="240">Firms</sticky>
+  </section>
+  <section id="2:49" name="Example 2: Stakeholder Map" x="5400" y="4649" width="4400" height="3286">
+    <text id="2:50" name="Example 2: Stakeholder Map" x="80" y="68" width="1220" height="107" />
+    <text id="2:51" name="Everyone connected to getting a story into the Riverbend Daily." x="80" y="187" width="4240" height="39" />
+    <shape-with-text id="2:52" x="760" y="326" width="2880" height="2880" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="2:55" x="1120" y="686" width="2160" height="2160" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="2:58" x="1480" y="1046" width="1440" height="1440" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="2:61" x="1840" y="1406" width="720" height="720" name="ELLIPSE"></shape-with-text>
+    <text id="2:64" name="Sets the rules" x="2065" y="396" width="270" height="48" />
+    <text id="2:65" name="Affected by the result" x="1987" y="756" width="426" height="48" />
+    <text id="2:66" name="Does part of the work" x="1989" y="1116" width="422" height="48" />
+    <text id="2:67" name="Has the problem" x="2039.5" y="1476" width="321" height="48" />
+    <sticky id="2:68" x="2080" y="1686" color="STICKY_GREEN" width="240" height="240">Editor-in-chief</sticky>
+    <sticky id="2:72" x="1540" y="1646" color="STICKY_BLUE" width="240" height="240">Reporter</sticky>
+    <sticky id="2:76" x="2620" y="1646" color="STICKY_BLUE" width="240" height="240">Fact-checker</sticky>
+    <sticky id="2:80" x="1698.162353515625" y="2027.837646484375" color="STICKY_BLUE" width="240" height="240">Copy editor</sticky>
+    <sticky id="2:84" x="2461.837646484375" y="2027.837646484375" color="STICKY_BLUE" width="240" height="240">Headline writer</sticky>
+    <sticky id="2:88" x="1180" y="1646" color="STICKY_YELLOW" width="240" height="240">Local readers</sticky>
+    <sticky id="2:92" x="2980" y="1646" color="STICKY_YELLOW" width="240" height="240">Makerspace director</sticky>
+    <sticky id="2:96" x="2080" y="2546" color="STICKY_YELLOW" width="240" height="240">Makerspace members</sticky>
+    <sticky id="2:100" x="1443.6038818359375" y="1009.6038818359375" color="STICKY_YELLOW" width="240" height="240">Press release contact</sticky>
+    <sticky id="2:104" x="2970.95458984375" y="2536.95458984375" color="STICKY_GRAY_UI3" width="240" height="240">Newsroom handbook</sticky>
+    <sticky id="2:108" x="1189.04541015625" y="2536.95458984375" color="STICKY_GRAY_UI3" width="240" height="240">Style guide rules</sticky>
+    <sticky id="2:112" x="2970.95458984375" y="755.0454711914062" color="STICKY_GRAY_UI3" width="240" height="240">Makerspace board fact sheet</sticky>
+    <sticky id="2002:881" x="1208" y="2551" color="STICKY_GRAY_UI3" width="240" height="240">Style guide rules</sticky>
+  </section>
+  <section id="3:61" name="Human System Map" x="0" y="8630" width="4400" height="1741">
+    <text id="3:62" name="3. Human System Map" x="80" y="68" width="960" height="107" />
+    <text id="3:63" name="Used in Milestone 1. How the work gets done today, step by step, before any AI." x="80" y="187" width="4240" height="39" />
+    <frame id="3:64" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="3:65" name="WHAT IT IS" x="36" y="32" width="4168" height="24" />
+      <text id="3:66" name="Each card is one step, in order. The arrows show what gets passed along. The stickies underneath are the rules that step follows." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="3:67" name="Frame" x="80" y="481" width="1030" height="186">
+      <text id="3:68" name="ON EACH CARD" x="36" y="32" width="958" height="24" />
+      <text id="3:69" name="Who does the step" x="36" y="70" width="958" height="39" />
+      <text id="3:70" name="A person, or a tool a person uses" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="3:71" name="Frame" x="1150" y="481" width="1030" height="186">
+      <text id="3:72" name="ON EACH CARD" x="36" y="32" width="958" height="24" />
+      <text id="3:73" name="What they do" x="36" y="70" width="958" height="39" />
+      <text id="3:74" name="One action, in a few words" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="3:75" name="Frame" x="2220" y="481" width="1030" height="186">
+      <text id="3:76" name="ON EACH ARROW" x="36" y="32" width="958" height="24" />
+      <text id="3:77" name="What moves to the next step" x="36" y="70" width="958" height="39" />
+      <text id="3:78" name="A message, a file, an approval, a number" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="3:79" name="Frame" x="3290" y="481" width="1030" height="186">
+      <text id="3:80" name="UNDER EACH CARD" x="36" y="32" width="958" height="24" />
+      <text id="3:81" name="The rules they follow" x="36" y="70" width="958" height="39" />
+      <text id="3:82" name="A deadline, a standard, a policy, a habit" x="36" y="123" width="958" height="31" />
+    </frame>
+    <shape-with-text id="3:83" x="10.448812484741211" y="808.7723388671875" width="429.959228515625" height="205.63267517089844" name="ROUNDED_RECTANGLE"> Market research team: records and verifies U.S. sales</shape-with-text>
+    <shape-with-text id="3:87" x="610" y="809" width="429.959228515625" height="205.63267517089844" name="ROUNDED_RECTANGLE">Analyst: searches and exports candidate comps</shape-with-text>
+    <connector id="3:107" x="446.4080505371094" y="890.3162841796875" connectorStart="3:83" connectorStartCap="NONE" connectorEnd="3:87" connectorEndCap="ARROW_LINES">Sales database</connector>
+    <shape-with-text id="3:91" x="1280" y="809" width="429.959228515625" height="205.63267517089844" name="ROUNDED_RECTANGLE">Analyst: screens each comp by hand</shape-with-text>
+    <connector id="3:111" x="1045.959228515625" y="890.3162841796875" connectorStart="3:87" connectorStartCap="NONE" connectorEnd="3:91" connectorEndCap="ARROW_LINES">CSV of 15–30 comps</connector>
+    <shape-with-text id="3:95" x="1985" y="809" width="429.959228515625" height="205.63267517089844" name="ROUNDED_RECTANGLE">Analyst: decides sale-leaseback / arm&#39;s length and calls people in the deal</shape-with-text>
+    <connector id="3:115" x="1715.959228515625" y="890.3162841796875" connectorStart="3:91" connectorStartCap="NONE" connectorEnd="3:95" connectorEndCap="ARROW_LINES">Flagged comps and reasons</connector>
+    <shape-with-text id="3:99" x="2655" y="809" width="429.959228515625" height="205.63267517089844" name="ROUNDED_RECTANGLE">Senior valuer: picks 4–6 comps, adjusts, concludes value</shape-with-text>
+    <connector id="3:119" x="2420.959228515625" y="890.3162841796875" connectorStart="3:95" connectorStartCap="NONE" connectorEnd="3:99" connectorEndCap="ARROW_LINES">Approved sheet</connector>
+    <shape-with-text id="3:103" x="3383" y="808" width="429.959228515625" height="205.63267517089844" name="ROUNDED_RECTANGLE">Reviewer: checks comps, math and sources</shape-with-text>
+    <connector id="3:123" x="3090.959228515625" y="889.8162841796875" connectorStart="3:99" connectorStartCap="NONE" connectorEnd="3:103" connectorEndCap="ARROW_LINES">Sales comparison section</connector>
+    <sticky id="3:127" x="113.26514434814453" y="1070.4871826171875" color="STICKY_YELLOW" width="225" height="232.38775634765625">Checked by people · Unconfirmed portfolio prices left blank</sticky>
+    <sticky id="3:131" x="819.8937377929688" y="1070.4871826171875" color="STICKY_YELLOW" width="225" height="225">Similar type, place, size · Newest first</sticky>
+    <sticky id="3:135" x="1526.5223388671875" y="1070.4871826171875" color="STICKY_YELLOW" width="225" height="271.38775634765625">Flag partial stakes, sale-leasebacks, portfolio sales · Check $/SF math</sticky>
+    <sticky id="3:139" x="2233.151123046875" y="1070.4871826171875" color="STICKY_YELLOW" width="225" height="225">Judgment call, not written down anywhere</sticky>
+    <sticky id="3:143" x="2939.779541015625" y="1070.4871826171875" color="STICKY_YELLOW" width="225" height="225">Professional judgment · Supported in workfile</sticky>
+    <sticky id="3:147" x="3485" y="1078" color="STICKY_YELLOW" width="225" height="225">Every comp traceable before it goes to the client</sticky>
+    <text id="3:156" name="Quick check: map what really happens, not what should happen. Workarounds count as steps." x="80" y="1627" width="4240" height="34" />
+    <sticky id="2002:1041" x="1526.5223388671875" y="1350.8953857421875" color="CUSTOM" width="225" height="225">Partial-stake sale slips through when time is short</sticky>
+    <sticky id="2002:1049" x="2233.151123046875" y="1341.5477294921875" color="CUSTOM" width="225" height="225">Waiting on calls to the deal parties</sticky>
+    <shape-with-text id="2037:1202" x="4088" y="808" width="312" height="205.63267517089844" name="ROUNDED_RECTANGLE">Report goes to the client</shape-with-text>
+    <connector id="2037:1212" x="3820.959228515625" y="890.31640625" connectorStart="3:103" connectorStartCap="NONE" connectorEnd="2037:1202" connectorEndCap="ARROW_LINES">Approval or questions</connector>
+    <sticky id="2037:1252" x="4131" y="1093" color="STICKY_YELLOW" width="225" height="225">Rejected comps kept on file in case the scope changes</sticky>
+  </section>
+  <section id="3:157" name="Example 3: Human System Map" x="5400" y="8630" width="4400" height="1166">
+    <text id="3:158" name="Example 3: Human System Map" x="80" y="68" width="1353" height="107" />
+    <text id="3:159" name="How a story gets from a press release into the Riverbend Daily today." x="80" y="187" width="4240" height="39" />
+    <shape-with-text id="3:160" x="80" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Press contact: sends the press release</shape-with-text>
+    <shape-with-text id="3:164" x="640" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Reporter: visits, takes notes, writes the draft</shape-with-text>
+    <connector id="3:192" x="386" y="374.5" connectorStart="3:160" connectorStartCap="NONE" connectorEnd="3:164" connectorEndCap="ARROW_LINES">Press release</connector>
+    <shape-with-text id="3:168" x="1200" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Fact-checker: checks every claim against the fact sheet</shape-with-text>
+    <connector id="3:196" x="946" y="374.5" connectorStart="3:164" connectorStartCap="NONE" connectorEnd="3:168" connectorEndCap="ARROW_LINES">Draft and facts used</connector>
+    <shape-with-text id="3:172" x="1760" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Reporter: fixes anything wrong</shape-with-text>
+    <connector id="3:200" x="1506" y="374.5" connectorStart="3:168" connectorStartCap="NONE" connectorEnd="3:172" connectorEndCap="ARROW_LINES">Fact-check report</connector>
+    <shape-with-text id="3:176" x="2320" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Copy editor: applies the style guide</shape-with-text>
+    <connector id="3:204" x="2066" y="374.5" connectorStart="3:172" connectorStartCap="NONE" connectorEnd="3:176" connectorEndCap="ARROW_LINES">Fixed draft</connector>
+    <shape-with-text id="3:180" x="2880" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Headline writer: writes three headlines</shape-with-text>
+    <connector id="3:208" x="2626" y="374.5" connectorStart="3:176" connectorStartCap="NONE" connectorEnd="3:180" connectorEndCap="ARROW_LINES">Clean draft</connector>
+    <shape-with-text id="3:184" x="3440" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Editor-in-chief: approves or sends it back</shape-with-text>
+    <connector id="3:212" x="3186" y="374.5" connectorStart="3:180" connectorStartCap="NONE" connectorEnd="3:184" connectorEndCap="ARROW_LINES">Draft and headlines</connector>
+    <shape-with-text id="3:188" x="4000" y="286" width="300" height="220" name="ROUNDED_RECTANGLE">Published story</shape-with-text>
+    <connector id="3:216" x="3746" y="374.5" connectorStart="3:184" connectorStartCap="NONE" connectorEnd="3:188" connectorEndCap="ARROW_LINES">Approval</connector>
+    <sticky id="3:220" x="669.1160888671875" y="566" color="STICKY_YELLOW" width="240" height="240">Every fact needs a source</sticky>
+    <sticky id="3:224" x="1229.1160888671875" y="566" color="STICKY_YELLOW" width="240" height="240">Fact sheet wins</sticky>
+    <sticky id="3:228" x="1789.1160888671875" y="566" color="STICKY_YELLOW" width="240" height="240">Fix every flagged item</sticky>
+    <sticky id="3:232" x="2349.1162109375" y="566" color="STICKY_YELLOW" width="240" height="240">No hype words</sticky>
+    <sticky id="3:236" x="2909.1162109375" y="566" color="STICKY_YELLOW" width="240" height="240">Under 10 words</sticky>
+    <sticky id="3:240" x="3469.1162109375" y="566" color="STICKY_YELLOW" width="240" height="240">Nothing runs unapproved</sticky>
+    <sticky id="3:244" x="1229.1160888671875" y="846" color="STICKY_YELLOW" width="240" height="240">Never edits the draft</sticky>
+    <sticky id="3:248" x="109.11611938476562" y="566" color="CUSTOM" width="240" height="240">Press release has errors</sticky>
+  </section>
+  <section id="4:163" name="Inputs and Sources" x="0" y="10571" width="4400" height="1595">
+    <text id="4:164" name="4. Inputs and Sources" x="80" y="68" width="932" height="107" />
+    <text id="4:165" name="Used in Milestone 1. The information your work needs, where it comes from today, and whether a system can get it." x="80" y="187" width="4240" height="39" />
+    <frame id="4:166" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="4:167" name="WHAT IT IS" x="36" y="32" width="4168" height="24" />
+      <text id="4:168" name="A list of every input the work needs. For each one: where it comes from today, how a system would get it, and whether you can actually get it." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="4:169" name="Frame" x="80" y="481" width="816" height="186">
+      <text id="4:170" name="EASIEST" x="36" y="32" width="744" height="24" />
+      <text id="4:171" name="Typed in" x="36" y="70" width="744" height="39" />
+      <text id="4:172" name="You type or paste it. Always works" x="36" y="123" width="744" height="31" />
+    </frame>
+    <frame id="4:173" name="Frame" x="936" y="481" width="816" height="186">
+      <text id="4:174" name="EASY" x="36" y="32" width="744" height="24" />
+      <text id="4:175" name="File export" x="36" y="70" width="744" height="39" />
+      <text id="4:176" name="A file you download, like your own data from an app" x="36" y="123" width="744" height="31" />
+    </frame>
+    <frame id="4:177" name="Frame" x="1792" y="481" width="816" height="186">
+      <text id="4:178" name="MEDIUM" x="36" y="32" width="744" height="24" />
+      <text id="4:179" name="Web page" x="36" y="70" width="744" height="39" />
+      <text id="4:180" name="A public page your system reads. Check the site&#39;s rules first" x="36" y="123" width="744" height="31" />
+    </frame>
+    <frame id="4:181" name="Frame" x="2648" y="481" width="816" height="217">
+      <text id="4:182" name="DEPENDS" x="36" y="32" width="744" height="24" />
+      <text id="4:183" name="API" x="36" y="70" width="744" height="39" />
+      <text id="4:184" name="A door a service opens for programs. Needs a key, has limits, and can close" x="36" y="123" width="744" height="62" />
+    </frame>
+    <frame id="4:185" name="Frame" x="3504" y="481" width="816" height="217">
+      <text id="4:186" name="HARDEST" x="36" y="32" width="744" height="24" />
+      <text id="4:187" name="Closed system" x="36" y="70" width="744" height="39" />
+      <text id="4:188" name="Records you can&#39;t reach, like a company database. Find another source" x="36" y="123" width="744" height="62" />
+    </frame>
+    <table id="4:189" x="80" y="758" tableNumRows="7" tableNumColumns="4" width="4240" height="608">
+      <table-cell id="T4:189;4:0;4:7" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="1017.5999755859375" height="79">Input</table-cell>
+      <table-cell id="T4:189;4:0;4:8" x="1017.5999755859375" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1187.199951171875" height="79">Comes from today</table-cell>
+      <table-cell id="T4:189;4:0;4:9" x="2204.7998046875" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1187.199951171875" height="79">How the system gets it</table-cell>
+      <table-cell id="T4:189;4:0;4:10" x="3392" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="848" height="79">Status</table-cell>
+      <table-cell id="T4:189;4:1;4:7" x="0" y="79" tableCellRowIndex="1" tableCellColumnIndex="0" width="1017.5999755859375" height="79"></table-cell>
+      <table-cell id="T4:189;4:1;4:8" x="1017.5999755859375" y="79" tableCellRowIndex="1" tableCellColumnIndex="1" width="1187.199951171875" height="79"></table-cell>
+      <table-cell id="T4:189;4:1;4:9" x="2204.7998046875" y="79" tableCellRowIndex="1" tableCellColumnIndex="2" width="1187.199951171875" height="79">Manual CSV upload</table-cell>
+      <table-cell id="T4:189;4:1;4:10" x="3392" y="79" tableCellRowIndex="1" tableCellColumnIndex="3" width="848" height="79">Easy to get</table-cell>
+      <table-cell id="T4:189;4:2;4:7" x="0" y="158" tableCellRowIndex="2" tableCellColumnIndex="0" width="1017.5999755859375" height="90"></table-cell>
+      <table-cell id="T4:189;4:2;4:8" x="1017.5999755859375" y="158" tableCellRowIndex="2" tableCellColumnIndex="1" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:2;4:9" x="2204.7998046875" y="158" tableCellRowIndex="2" tableCellColumnIndex="2" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:2;4:10" x="3392" y="158" tableCellRowIndex="2" tableCellColumnIndex="3" width="848" height="90"></table-cell>
+      <table-cell id="T4:189;4:3;4:7" x="0" y="248" tableCellRowIndex="3" tableCellColumnIndex="0" width="1017.5999755859375" height="90"></table-cell>
+      <table-cell id="T4:189;4:3;4:8" x="1017.5999755859375" y="248" tableCellRowIndex="3" tableCellColumnIndex="1" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:3;4:9" x="2204.7998046875" y="248" tableCellRowIndex="3" tableCellColumnIndex="2" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:3;4:10" x="3392" y="248" tableCellRowIndex="3" tableCellColumnIndex="3" width="848" height="90"></table-cell>
+      <table-cell id="T4:189;4:4;4:7" x="0" y="338" tableCellRowIndex="4" tableCellColumnIndex="0" width="1017.5999755859375" height="90"></table-cell>
+      <table-cell id="T4:189;4:4;4:8" x="1017.5999755859375" y="338" tableCellRowIndex="4" tableCellColumnIndex="1" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:4;4:9" x="2204.7998046875" y="338" tableCellRowIndex="4" tableCellColumnIndex="2" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:4;4:10" x="3392" y="338" tableCellRowIndex="4" tableCellColumnIndex="3" width="848" height="90"></table-cell>
+      <table-cell id="T4:189;4:5;4:7" x="0" y="428" tableCellRowIndex="5" tableCellColumnIndex="0" width="1017.5999755859375" height="90"></table-cell>
+      <table-cell id="T4:189;4:5;4:8" x="1017.5999755859375" y="428" tableCellRowIndex="5" tableCellColumnIndex="1" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:5;4:9" x="2204.7998046875" y="428" tableCellRowIndex="5" tableCellColumnIndex="2" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:5;4:10" x="3392" y="428" tableCellRowIndex="5" tableCellColumnIndex="3" width="848" height="90"></table-cell>
+      <table-cell id="T4:189;4:6;4:7" x="0" y="518" tableCellRowIndex="6" tableCellColumnIndex="0" width="1017.5999755859375" height="90"></table-cell>
+      <table-cell id="T4:189;4:6;4:8" x="1017.5999755859375" y="518" tableCellRowIndex="6" tableCellColumnIndex="1" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:6;4:9" x="2204.7998046875" y="518" tableCellRowIndex="6" tableCellColumnIndex="2" width="1187.199951171875" height="90"></table-cell>
+      <table-cell id="T4:189;4:6;4:10" x="3392" y="518" tableCellRowIndex="6" tableCellColumnIndex="3" width="848" height="90"></table-cell>
+    </table>
+    <text id="4:246" name="Status: Easy to get (green), Needs checking (yellow), or Can&#39;t get (red). Color the status cell to match." x="80" y="1417" width="4240" height="34" />
+    <text id="4:247" name="Quick check: if you can&#39;t name where an input comes from, your system can&#39;t use it yet. Mark it Needs checking and say what you&#39;ll check." x="80" y="1481" width="4240" height="34" />
+    <table id="2037:1261" x="80" y="837" tableNumRows="7" tableNumColumns="4" width="4240" height="532">
+      <table-cell id="T2037:1261;2037:0;2037:7" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="1060" height="76">Sales comps</table-cell>
+      <table-cell id="T2037:1261;2037:0;2037:8" x="1060" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1060" height="76">Company database (like Green Street)</table-cell>
+      <table-cell id="T2037:1261;2037:0;2037:9" x="2120" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1060" height="76">Made-up CSV, same columns, built by me</table-cell>
+      <table-cell id="T2037:1261;2037:0;2037:10" x="3180" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="1060" height="76">Easy to get</table-cell>
+      <table-cell id="T2037:1261;2037:1;2037:7" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="1060" height="76">Checks and thresholds</table-cell>
+      <table-cell id="T2037:1261;2037:1;2037:8" x="1060" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="1060" height="76">My written checklist</table-cell>
+      <table-cell id="T2037:1261;2037:1;2037:9" x="2120" y="76" tableCellRowIndex="1" tableCellColumnIndex="2" width="1060" height="76">Settings file I type</table-cell>
+      <table-cell id="T2037:1261;2037:1;2037:10" x="3180" y="76" tableCellRowIndex="1" tableCellColumnIndex="3" width="1060" height="76">Easy to get</table-cell>
+      <table-cell id="T2037:1261;2037:2;2037:7" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="1060" height="76">Subject property</table-cell>
+      <table-cell id="T2037:1261;2037:2;2037:8" x="1060" y="152" tableCellRowIndex="2" tableCellColumnIndex="1" width="1060" height="76">Analyst</table-cell>
+      <table-cell id="T2037:1261;2037:2;2037:9" x="2120" y="152" tableCellRowIndex="2" tableCellColumnIndex="2" width="1060" height="76">Typed in</table-cell>
+      <table-cell id="T2037:1261;2037:2;2037:10" x="3180" y="152" tableCellRowIndex="2" tableCellColumnIndex="3" width="1060" height="76">Easy to get</table-cell>
+      <table-cell id="T2037:1261;2037:3;2037:7" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="1060" height="76">Source column</table-cell>
+      <table-cell id="T2037:1261;2037:3;2037:8" x="1060" y="228" tableCellRowIndex="3" tableCellColumnIndex="1" width="1060" height="76">Analyst types it</table-cell>
+      <table-cell id="T2037:1261;2037:3;2037:9" x="2120" y="228" tableCellRowIndex="3" tableCellColumnIndex="2" width="1060" height="76">Column in the CSV</table-cell>
+      <table-cell id="T2037:1261;2037:3;2037:10" x="3180" y="228" tableCellRowIndex="3" tableCellColumnIndex="3" width="1060" height="76">Easy to get</table-cell>
+      <table-cell id="T2037:1261;2037:4;2037:7" x="0" y="304" tableCellRowIndex="4" tableCellColumnIndex="0" width="1060" height="76">Answer key for testing</table-cell>
+      <table-cell id="T2037:1261;2037:4;2037:8" x="1060" y="304" tableCellRowIndex="4" tableCellColumnIndex="1" width="1060" height="76">Me</table-cell>
+      <table-cell id="T2037:1261;2037:4;2037:9" x="2120" y="304" tableCellRowIndex="4" tableCellColumnIndex="2" width="1060" height="76">Spreadsheet I make</table-cell>
+      <table-cell id="T2037:1261;2037:4;2037:10" x="3180" y="304" tableCellRowIndex="4" tableCellColumnIndex="3" width="1060" height="76">Easy to get</table-cell>
+      <table-cell id="T2037:1261;2037:5;2037:7" x="0" y="380" tableCellRowIndex="5" tableCellColumnIndex="0" width="1060" height="76">Real company or Green Street files</table-cell>
+      <table-cell id="T2037:1261;2037:5;2037:8" x="1060" y="380" tableCellRowIndex="5" tableCellColumnIndex="1" width="1060" height="76">RREA / the firm</table-cell>
+      <table-cell id="T2037:1261;2037:5;2037:9" x="2120" y="380" tableCellRowIndex="5" tableCellColumnIndex="2" width="1060" height="76">Not used in this project</table-cell>
+      <table-cell id="T2037:1261;2037:5;2037:10" x="3180" y="380" tableCellRowIndex="5" tableCellColumnIndex="3" width="1060" height="76">Needs checking</table-cell>
+      <table-cell id="T2037:1261;2037:6;2037:7" x="0" y="456" tableCellRowIndex="6" tableCellColumnIndex="0" width="1060" height="76">Deal motivations and incentives</table-cell>
+      <table-cell id="T2037:1261;2037:6;2037:8" x="1060" y="456" tableCellRowIndex="6" tableCellColumnIndex="1" width="1060" height="76">Calls to the parties</table-cell>
+      <table-cell id="T2037:1261;2037:6;2037:9" x="2120" y="456" tableCellRowIndex="6" tableCellColumnIndex="2" width="1060" height="76">No way to get it</table-cell>
+      <table-cell id="T2037:1261;2037:6;2037:10" x="3180" y="456" tableCellRowIndex="6" tableCellColumnIndex="3" width="1060" height="76">Can’t get</table-cell>
+    </table>
+  </section>
+  <section id="4:248" name="Example 4: Inputs and Sources" x="5400" y="10571" width="4400" height="985">
+    <text id="4:249" name="Example 4: Inputs and Sources" x="80" y="68" width="1324" height="107" />
+    <text id="4:250" name="Everything the newsroom reads to write a story, and where each piece comes from." x="80" y="187" width="4240" height="39" />
+    <table id="4:251" x="80" y="286" tableNumRows="7" tableNumColumns="4" width="4240" height="619">
+      <table-cell id="T4:251;4:11;4:18" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="1017.5999755859375" height="79">Input</table-cell>
+      <table-cell id="T4:251;4:11;4:19" x="1017.5999755859375" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1187.199951171875" height="79">Comes from today</table-cell>
+      <table-cell id="T4:251;4:11;4:20" x="2204.7998046875" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1187.199951171875" height="79">How the system gets it</table-cell>
+      <table-cell id="T4:251;4:11;4:21" x="3392" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="848" height="79">Status</table-cell>
+      <table-cell id="T4:251;4:12;4:18" x="0" y="79" tableCellRowIndex="1" tableCellColumnIndex="0" width="1017.5999755859375" height="90">Press release</table-cell>
+      <table-cell id="T4:251;4:12;4:19" x="1017.5999755859375" y="79" tableCellRowIndex="1" tableCellColumnIndex="1" width="1187.199951171875" height="90">Makerspace communications contact</table-cell>
+      <table-cell id="T4:251;4:12;4:20" x="2204.7998046875" y="79" tableCellRowIndex="1" tableCellColumnIndex="2" width="1187.199951171875" height="90">Saved as a file in sources</table-cell>
+      <table-cell id="T4:251;4:12;4:21" x="3392" y="79" tableCellRowIndex="1" tableCellColumnIndex="3" width="848" height="90">Easy to get</table-cell>
+      <table-cell id="T4:251;4:13;4:18" x="0" y="169" tableCellRowIndex="2" tableCellColumnIndex="0" width="1017.5999755859375" height="90">Reporter notes</table-cell>
+      <table-cell id="T4:251;4:13;4:19" x="1017.5999755859375" y="169" tableCellRowIndex="2" tableCellColumnIndex="1" width="1187.199951171875" height="90">Reporter&#39;s site visit and interview</table-cell>
+      <table-cell id="T4:251;4:13;4:20" x="2204.7998046875" y="169" tableCellRowIndex="2" tableCellColumnIndex="2" width="1187.199951171875" height="90">Typed into a file in sources</table-cell>
+      <table-cell id="T4:251;4:13;4:21" x="3392" y="169" tableCellRowIndex="2" tableCellColumnIndex="3" width="848" height="90">Easy to get</table-cell>
+      <table-cell id="T4:251;4:14;4:18" x="0" y="259" tableCellRowIndex="3" tableCellColumnIndex="0" width="1017.5999755859375" height="90">Fact sheet</table-cell>
+      <table-cell id="T4:251;4:14;4:19" x="1017.5999755859375" y="259" tableCellRowIndex="3" tableCellColumnIndex="1" width="1187.199951171875" height="90">Makerspace board</table-cell>
+      <table-cell id="T4:251;4:14;4:20" x="2204.7998046875" y="259" tableCellRowIndex="3" tableCellColumnIndex="2" width="1187.199951171875" height="90">Saved as a file in sources</table-cell>
+      <table-cell id="T4:251;4:14;4:21" x="3392" y="259" tableCellRowIndex="3" tableCellColumnIndex="3" width="848" height="90">Easy to get</table-cell>
+      <table-cell id="T4:251;4:15;4:18" x="0" y="349" tableCellRowIndex="4" tableCellColumnIndex="0" width="1017.5999755859375" height="90">Style and headline rules</table-cell>
+      <table-cell id="T4:251;4:15;4:19" x="1017.5999755859375" y="349" tableCellRowIndex="4" tableCellColumnIndex="1" width="1187.199951171875" height="90">Newsroom handbook</table-cell>
+      <table-cell id="T4:251;4:15;4:20" x="2204.7998046875" y="349" tableCellRowIndex="4" tableCellColumnIndex="2" width="1187.199951171875" height="90">Written as skills</table-cell>
+      <table-cell id="T4:251;4:15;4:21" x="3392" y="349" tableCellRowIndex="4" tableCellColumnIndex="3" width="848" height="90">Easy to get</table-cell>
+      <table-cell id="T4:251;4:16;4:18" x="0" y="439" tableCellRowIndex="5" tableCellColumnIndex="0" width="1017.5999755859375" height="90">Background on the area</table-cell>
+      <table-cell id="T4:251;4:16;4:19" x="1017.5999755859375" y="439" tableCellRowIndex="5" tableCellColumnIndex="1" width="1187.199951171875" height="90">Public web pages</table-cell>
+      <table-cell id="T4:251;4:16;4:20" x="2204.7998046875" y="439" tableCellRowIndex="5" tableCellColumnIndex="2" width="1187.199951171875" height="90">Web search, turned off for now</table-cell>
+      <table-cell id="T4:251;4:16;4:21" x="3392" y="439" tableCellRowIndex="5" tableCellColumnIndex="3" width="848" height="90">Needs checking</table-cell>
+      <table-cell id="T4:251;4:17;4:18" x="0" y="529" tableCellRowIndex="6" tableCellColumnIndex="0" width="1017.5999755859375" height="90">Reader corrections</table-cell>
+      <table-cell id="T4:251;4:17;4:19" x="1017.5999755859375" y="529" tableCellRowIndex="6" tableCellColumnIndex="1" width="1187.199951171875" height="90">Emails from readers</table-cell>
+      <table-cell id="T4:251;4:17;4:20" x="2204.7998046875" y="529" tableCellRowIndex="6" tableCellColumnIndex="2" width="1187.199951171875" height="90">No way to get them yet</table-cell>
+      <table-cell id="T4:251;4:17;4:21" x="3392" y="529" tableCellRowIndex="6" tableCellColumnIndex="3" width="848" height="90">Can&#39;t get</table-cell>
+    </table>
+  </section>
+  <section id="4:315" name="Iceberg" x="0" y="12366" width="4400" height="2001">
+    <text id="4:316" name="5. Iceberg" x="80" y="68" width="426" height="107" />
+    <text id="4:317" name="Used in Milestone 1. Start with one event you can see, then dig down to what causes it." x="80" y="187" width="4240" height="39" />
+    <frame id="4:318" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="4:319" name="WHAT IT IS" x="36" y="32" width="4168" height="24" />
+      <text id="4:320" name="Four levels under one event. The deeper the level, the bigger the change a system can make." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="4:321" name="Frame" x="80" y="481" width="1030" height="186">
+      <text id="4:322" name="LEVEL 1" x="36" y="32" width="958" height="24" />
+      <text id="4:323" name="Event" x="36" y="70" width="958" height="39" />
+      <text id="4:324" name="What happened? One moment you could see" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="4:325" name="Frame" x="1150" y="481" width="1030" height="186">
+      <text id="4:326" name="LEVEL 2" x="36" y="32" width="958" height="24" />
+      <text id="4:327" name="Pattern" x="36" y="70" width="958" height="39" />
+      <text id="4:328" name="What keeps happening? Has this happened before?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="4:329" name="Frame" x="2220" y="481" width="1030" height="186">
+      <text id="4:330" name="LEVEL 3" x="36" y="32" width="958" height="24" />
+      <text id="4:331" name="Structure" x="36" y="70" width="958" height="39" />
+      <text id="4:332" name="What causes the pattern? Rules, tools, schedules, handoffs" x="36" y="123" width="958" height="31" />
+    </frame>
+    <frame id="4:333" name="Frame" x="3290" y="481" width="1030" height="186">
+      <text id="4:334" name="LEVEL 4" x="36" y="32" width="958" height="24" />
+      <text id="4:335" name="Mental model" x="36" y="70" width="958" height="39" />
+      <text id="4:336" name="What do people believe that keeps the structure in place?" x="36" y="123" width="958" height="31" />
+    </frame>
+    <shape-with-text id="4:337" x="455" y="747" width="900" height="220" name="ROUNDED_RECTANGLE">Event</shape-with-text>
+    <sticky id="4:341" x="1850" y="737" color="WHITE" width="416" height="240">A partial-stake sale was used as a comp</sticky>
+    <text id="4:345" name="Water line: everything below is hard to see" x="80" y="979" width="487" height="29" />
+    <shape-with-text id="4:346" x="330" y="1027" width="1150" height="220" name="ROUNDED_RECTANGLE">Pattern</shape-with-text>
+    <sticky id="4:350" x="1850" y="1017" color="WHITE" width="416" height="240">Problem comps slip through when time is short</sticky>
+    <shape-with-text id="4:354" x="205" y="1307" width="1400" height="220" name="ROUNDED_RECTANGLE">Structure</shape-with-text>
+    <sticky id="4:358" x="1850" y="1297" color="WHITE" width="416" height="240">Hand screening, flag rules not written down, no record of what was checked or of wrong flags</sticky>
+    <shape-with-text id="4:362" x="80" y="1587" width="1650" height="220" name="ROUNDED_RECTANGLE">Mental model</shape-with-text>
+    <sticky id="4:366" x="1850" y="1577" color="WHITE" width="416" height="240">“If it’s in the database, it’s verified.”</sticky>
+    <text id="4:370" name="Quick check: if your answer at every level is about one person&#39;s mistake, go deeper. Structures and beliefs are where systems help." x="80" y="1887" width="4240" height="34" />
+  </section>
+  <section id="4:371" name="Example 5: Iceberg" x="5400" y="12366" width="4400" height="1436">
+    <text id="4:372" name="Example 5: Iceberg" x="80" y="68" width="819" height="107" />
+    <text id="4:373" name="One wrong fact in print, and what&#39;s underneath it." x="80" y="187" width="4240" height="39" />
+    <shape-with-text id="4:374" x="455" y="286" width="900" height="220" name="ROUNDED_RECTANGLE">Event</shape-with-text>
+    <sticky id="4:378" x="1850" y="276" color="STICKY_YELLOW" width="416" height="240">The wrong opening date got printed</sticky>
+    <text id="4:382" name="Water line: everything below is hard to see" x="80" y="518" width="487" height="29" />
+    <shape-with-text id="4:383" x="330" y="566" width="1150" height="220" name="ROUNDED_RECTANGLE">Pattern</shape-with-text>
+    <sticky id="4:387" x="1850" y="556" color="STICKY_YELLOW" width="416" height="240">Press release errors slip through most weeks</sticky>
+    <shape-with-text id="4:391" x="205" y="846" width="1400" height="220" name="ROUNDED_RECTANGLE">Structure</shape-with-text>
+    <sticky id="4:395" x="1850" y="836" color="STICKY_YELLOW" width="416" height="240">One person writes and checks the same story</sticky>
+    <shape-with-text id="4:399" x="80" y="1126" width="1650" height="220" name="ROUNDED_RECTANGLE">Mental model</shape-with-text>
+    <sticky id="4:403" x="1850" y="1116" color="STICKY_YELLOW" width="416" height="240">Press releases are official, so they must be right</sticky>
+    <frame id="6:653" name="Frame" x="2800" y="320" width="1520" height="217">
+      <text id="6:654" name="WHERE THE SYSTEM ACTS" x="36" y="32" width="1448" height="24" />
+      <text id="6:655" name="Structure" x="36" y="70" width="1448" height="39" />
+      <text id="6:656" name="The newsroom system changes the structure: a separate fact-checker that can&#39;t edit the story, and a fact sheet that always wins. Fixing one wrong date would only fix the event." x="36" y="123" width="1448" height="62" />
+    </frame>
+  </section>
+  <section id="5:318" name="Workflow" x="0" y="14567" width="5000" height="4395">
+    <text id="5:319" name="6. Workflow" x="80" y="68" width="512" height="107" />
+    <connector id="2002:1358" x="1680" y="3870.482421875" connectorStart="5:318" connectorStartCap="NONE" connectorEnd="5:318" connectorEndCap="ARROW_LINES"></connector>
+    <text id="5:320" name="Used in Milestone 1 Final and Milestone 2. Your human system map, drawn as a swimlane flowchart: who does each step, what moves between them, and where decisions happen." x="80" y="187" width="4840" height="39" />
+    <frame id="5:321" name="Frame" x="80" y="286" width="4840" height="155">
+      <text id="5:322" name="WHAT IT IS" x="36" y="32" width="4768" height="24" />
+      <text id="5:323" name="A swimlane flowchart. Each lane is one person or role. Standard shapes show the kind of step. Every arrow that crosses a lane is a handoff." x="36" y="70" width="4768" height="53" />
+    </frame>
+    <text id="5:324" name="Shape" x="80" y="501" width="87" height="34" />
+    <text id="5:325" name="Name" x="600" y="501" width="80" height="34" />
+    <text id="5:326" name="What it means" x="1060" y="501" width="197" height="34" />
+    <text id="5:327" name="Newsroom example" x="2400" y="501" width="271" height="34" />
+    <text id="5:328" name="In an agent system" x="3540" y="501" width="259" height="34" />
+    <shape-with-text id="5:329" x="150" y="601" width="300" height="140" name="ELLIPSE"></shape-with-text>
+    <text id="5:332" name="Start or End" x="600" y="651" width="173" height="36" />
+    <text id="5:333" name="Where the work begins, and where it&#39;s finished" x="1060" y="653" width="1300" height="31" />
+    <text id="5:334" name="Story assigned. Story published" x="2400" y="653" width="1100" height="31" />
+    <text id="5:335" name="What starts the system, and the finished output" x="3540" y="653" width="1380" height="31" />
+    <shape-with-text id="5:336" x="150" y="801" width="300" height="140" name="SQUARE"></shape-with-text>
+    <text id="5:340" name="Step" x="600" y="851" width="68" height="36" />
+    <text id="5:341" name="Something a person does" x="1060" y="853" width="1300" height="31" />
+    <text id="5:342" name="Write the draft" x="2400" y="853" width="1100" height="31" />
+    <text id="5:343" name="Work an agent can do" x="3540" y="853" width="1380" height="31" />
+    <shape-with-text id="5:344" x="180" y="986" width="240" height="170" name="DIAMOND"></shape-with-text>
+    <text id="5:348" name="Decision" x="600" y="1051" width="126" height="36" />
+    <text id="5:349" name="A question with a yes path and a no path" x="1060" y="1053" width="1300" height="31" />
+    <text id="5:350" name="Anything wrong?" x="2400" y="1053" width="1100" height="31" />
+    <text id="5:351" name="A check, or a call a person makes" x="3540" y="1053" width="1380" height="31" />
+    <shape-with-text id="5:352" x="150" y="1201" width="300" height="140" name="PARALLELOGRAM_RIGHT"></shape-with-text>
+    <text id="5:356" name="Input or Output" x="600" y="1251" width="222" height="36" />
+    <text id="5:357" name="Information coming in or going out" x="1060" y="1253" width="1300" height="31" />
+    <text id="5:358" name="Press release, notes, fact sheet" x="2400" y="1253" width="1100" height="31" />
+    <text id="5:359" name="Files or data the system reads or writes" x="3540" y="1253" width="1380" height="31" />
+    <shape-with-text id="5:360" x="150" y="1401" width="300" height="140" name="DOCUMENT_SINGLE"></shape-with-text>
+    <text id="5:364" name="Document" x="600" y="1451" width="150" height="36" />
+    <text id="5:365" name="A file passed from one person to the next" x="1060" y="1453" width="1300" height="31" />
+    <text id="5:366" name="Draft story" x="2400" y="1453" width="1100" height="31" />
+    <text id="5:367" name="A file saved in a folder" x="3540" y="1453" width="1380" height="31" />
+    <shape-with-text id="5:368" x="150" y="1601" width="300" height="140" name="ENG_DATABASE"></shape-with-text>
+    <text id="5:374" name="Stored data" x="600" y="1651" width="170" height="36" />
+    <text id="5:375" name="Information that&#39;s kept and used again later" x="1060" y="1653" width="1300" height="31" />
+    <text id="5:376" name="Published stories" x="2400" y="1653" width="1100" height="31" />
+    <text id="5:377" name="A folder or a database" x="3540" y="1653" width="1380" height="31" />
+    <shape-with-text id="5:378" x="150" y="1801" width="300" height="140" name="PREDEFINED_PROCESS"></shape-with-text>
+    <text id="5:384" name="Repeatable method" x="600" y="1851" width="284" height="36" />
+    <text id="5:385" name="A step done the same way every time, by following set rules" x="1060" y="1853" width="1300" height="31" />
+    <text id="5:386" name="Apply the style guide" x="2400" y="1853" width="1100" height="31" />
+    <text id="5:387" name="Often becomes a skill" x="3540" y="1853" width="1380" height="31" />
+    <connector id="5:388" x="120" y="2071" connectorStart="0:1" connectorStartCap="NONE" connectorEnd="0:1" connectorEndCap="ARROW_LINES"></connector>
+    <text id="5:392" name="Arrow" x="600" y="2051" width="88" height="36" />
+    <text id="5:393" name="What happens next. Label it with what gets passed along" x="1060" y="2053" width="1300" height="31" />
+    <text id="5:394" name="Fact-check report" x="2400" y="2053" width="1100" height="31" />
+    <text id="5:395" name="A handoff" x="3540" y="2053" width="1380" height="31" />
+    <shape-with-text id="5:396" x="80" y="2201" width="440" height="140" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:400" x="80" y="2201" width="140" height="140" name="SQUARE">Role</shape-with-text>
+    <text id="5:404" name="Lane" x="600" y="2251" width="71" height="36" />
+    <text id="5:405" name="One row for each person or role. Every step in a lane belongs to that role" x="1060" y="2253" width="1300" height="31" />
+    <text id="5:406" name="Reporter" x="2400" y="2253" width="1100" height="31" />
+    <text id="5:407" name="Who owns each step. Often one agent per lane" x="3540" y="2253" width="1380" height="31" />
+    <text id="5:408" name="Your workflow" x="80" y="2431" width="338" height="58" />
+    <text id="5:409" name="Rename each lane with a role from your human system map. Start with an oval and end with an oval. Copy shapes from the row below, and label every arrow with what gets passed along. Add or remove lanes as you need." x="80" y="2511" width="4840" height="34" />
+    <shape-with-text id="5:410" x="80" y="2646" width="280" height="150" name="ELLIPSE">Start or End</shape-with-text>
+    <shape-with-text id="5:413" x="420" y="2646" width="280" height="150" name="SQUARE">Step</shape-with-text>
+    <shape-with-text id="5:417" x="760" y="2621" width="280" height="200" name="DIAMOND">Decision?</shape-with-text>
+    <shape-with-text id="5:421" x="1100" y="2646" width="280" height="150" name="PARALLELOGRAM_RIGHT">Input or Output</shape-with-text>
+    <shape-with-text id="5:425" x="1440" y="2646" width="280" height="150" name="DOCUMENT_SINGLE">Document</shape-with-text>
+    <shape-with-text id="5:429" x="1780" y="2646" width="280" height="150" name="ENG_DATABASE">Stored data</shape-with-text>
+    <shape-with-text id="5:435" x="2120" y="2646" width="280" height="150" name="PREDEFINED_PROCESS">Repeatable method</shape-with-text>
+    <shape-with-text id="5:441" x="80" y="2881" width="4840" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:445" x="80" y="2881" width="260" height="340" name="SQUARE">Valuation Analyst</shape-with-text>
+    <shape-with-text id="5:449" x="80" y="3221" width="4840" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:453" x="80" y="3221" width="260" height="340" name="SQUARE">Agent</shape-with-text>
+    <shape-with-text id="5:457" x="80" y="3561" width="4840" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:461" x="80" y="3561" width="260" height="340" name="SQUARE">Senior valuer</shape-with-text>
+    <shape-with-text id="5:465" x="80" y="3901" width="4840" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:469" x="80" y="3901" width="260" height="340" name="SQUARE">Reviewer</shape-with-text>
+    <text id="5:473" name="Quick check: if a lane has no steps, that role may not belong in the system. If one lane has almost every step, ask whether that role is really several jobs." x="80" y="4281" width="4840" height="34" />
+    <shape-with-text id="2002:1146" x="1360" y="2881" width="280" height="150" name="ENG_DATABASE">Sales database</shape-with-text>
+    <shape-with-text id="2002:1155" x="420" y="2976" width="280" height="150" name="ELLIPSE">Subject property assigned</shape-with-text>
+    <shape-with-text id="2002:1162" x="890" y="2978" width="280" height="150" name="SQUARE">Search &amp; export candidate comps</shape-with-text>
+    <shape-with-text id="2002:1169" x="1720" y="2978" width="280" height="150" name="PARALLELOGRAM_RIGHT">CSV of 15-30 candidates</shape-with-text>
+    <shape-with-text id="2002:1176" x="2129" y="3361" width="342" height="200" name="PREDEFINED_PROCESS">Screen each comp (skill comp-checks): green, yellow or red + one-line reason</shape-with-text>
+    <shape-with-text id="2002:1210" x="2240" y="2881" width="656" height="97" name="SQUARE">Waiting: analyst calls people in the deal and decides</shape-with-text>
+    <shape-with-text id="2002:1224" x="4172" y="3631" width="280" height="200" name="SQUARE">Reviewed approved list only: pick 3-5 comps and adjust</shape-with-text>
+    <shape-with-text id="2002:1231" x="4640" y="3656" width="280" height="150" name="DOCUMENT_SINGLE">Select comps and value</shape-with-text>
+    <shape-with-text id="2002:1238" x="4160" y="3921" width="342" height="270" name="DIAMOND">Every comp is supported?</shape-with-text>
+    <shape-with-text id="2002:1245" x="3622" y="3981" width="280" height="150" name="ELLIPSE">Report goes to client</shape-with-text>
+    <shape-with-text id="2002:1252" x="4640" y="3981" width="280" height="150" name="SQUARE">Check comps, math and sources</shape-with-text>
+    <connector id="2002:1302" x="1178.5" y="2956" connectorStart="2002:1146" connectorStartCap="NONE" connectorEnd="2002:1162" connectorEndCap="ARROW_LINES">Sales records</connector>
+    <connector id="2002:1306" x="707.9995727539062" y="3031.498046875" connectorStart="2002:1155" connectorStartCap="NONE" connectorEnd="2002:1162" connectorEndCap="ARROW_LINES">Subject property</connector>
+    <connector id="2002:1310" x="1178.5" y="3032.5" connectorStart="2002:1162" connectorStartCap="NONE" connectorEnd="2002:1169" connectorEndCap="ARROW_LINES">Candidate list</connector>
+    <connector id="2002:1314" x="1769.5" y="3136" connectorStart="2002:1169" connectorStartCap="NONE" connectorEnd="2002:1176" connectorEndCap="ARROW_LINES">CSV + Source column</connector>
+    <connector id="2002:1338" x="4460" y="3710.5" connectorStart="2002:1224" connectorStartCap="NONE" connectorEnd="2002:1231" connectorEndCap="ARROW_LINES">Comps</connector>
+    <connector id="2002:1342" x="4715.5" y="3814" connectorStart="2002:1231" connectorStartCap="NONE" connectorEnd="2002:1252" connectorEndCap="ARROW_LINES">Comps + value</connector>
+    <connector id="2002:1346" x="4510.5" y="4056" connectorStart="2002:1252" connectorStartCap="NONE" connectorEnd="2002:1238" connectorEndCap="ARROW_LINES"></connector>
+    <connector id="2002:1350" x="3910.5" y="4035.5" connectorStart="2002:1238" connectorStartCap="NONE" connectorEnd="2002:1245" connectorEndCap="ARROW_LINES">Yes</connector>
+    <connector id="2002:1354" x="4124" y="3731" connectorStart="2002:1238" connectorStartCap="NONE" connectorEnd="2002:1224" connectorEndCap="ARROW_LINES">No</connector>
+    <shape-with-text id="2039:1399" x="3296" y="2995" width="280" height="200" name="DIAMOND">Flags right?</shape-with-text>
+    <shape-with-text id="2041:1516" x="2160" y="3009" width="280" height="172" name="ENG_DATABASE">Settings file: 
+Check &amp; Threshold</shape-with-text>
+    <shape-with-text id="2041:1543" x="2530" y="3009" width="560" height="172" name="SQUARE">Review each flag; collect the missing data; call people involved in the deal; make judgment call and decisions</shape-with-text>
+    <shape-with-text id="2041:1558" x="2670" y="3373" width="280" height="175" name="DOCUMENT_SINGLE">Screened sheet (flag, reason, settings + run date)</shape-with-text>
+    <shape-with-text id="2041:1568" x="3733" y="3020" width="280" height="150" name="SQUARE">Add comment or note to each yellow comp</shape-with-text>
+    <shape-with-text id="2041:1575" x="4172" y="3007" width="280" height="172" name="DOCUMENT_SINGLE">Approved sheet (green + yellow with comments)</shape-with-text>
+    <shape-with-text id="2041:1582" x="4640" y="3018" width="280" height="150" name="ENG_DATABASE">Kept for reruns</shape-with-text>
+    <connector id="2041:1597" x="2212" y="3189" connectorStart="2041:1516" connectorStartCap="NONE" connectorEnd="2002:1176" connectorEndCap="ARROW_LINES">Checks &amp;amp; Thresholds</connector>
+    <connector id="2041:1601" x="2479" y="3440" connectorStart="2002:1176" connectorStartCap="NONE" connectorEnd="2041:1558" connectorEndCap="ARROW_LINES">Flags &amp;amp; Reasons</connector>
+    <connector id="2041:1611" x="2742.5" y="3189.5" connectorStart="2041:1558" connectorStartCap="NONE" connectorEnd="2041:1543" connectorEndCap="ARROW_LINES">Screened sheet</connector>
+    <connector id="2041:1615" x="3098" y="3074.5" connectorStart="2041:1543" connectorStartCap="NONE" connectorEnd="2039:1399" connectorEndCap="ARROW_LINES">Reviewed sheet</connector>
+    <connector id="2041:1619" x="3584" y="3074.5" connectorStart="2039:1399" connectorStartCap="NONE" connectorEnd="2041:1568" connectorEndCap="ARROW_LINES">Yes</connector>
+    <connector id="2041:1623" x="4020.999267578125" y="3073.50390625" connectorStart="2041:1568" connectorStartCap="NONE" connectorEnd="2041:1575" connectorEndCap="ARROW_LINES">Comments</connector>
+    <connector id="2041:1627" x="4460" y="3072.5" connectorStart="2041:1575" connectorStartCap="NONE" connectorEnd="2041:1582" connectorEndCap="ARROW_LINES">Red comps</connector>
+    <connector id="2041:1635" x="4226" y="3187" connectorStart="2041:1575" connectorStartCap="NONE" connectorEnd="2002:1224" connectorEndCap="ARROW_LINES">Approved sheet only</connector>
+    <connector id="2041:1654" x="2810" y="3189.5" connectorStart="2039:1399" connectorStartCap="NONE" connectorEnd="2041:1543" connectorEndCap="ARROW_LINES">No</connector>
+  </section>
+  <section id="5:474" name="Example 6: Workflow" x="5400" y="14567" width="5000" height="2194">
+    <text id="5:475" name="Example 6: Workflow" x="80" y="68" width="906" height="107" />
+    <text id="5:476" name="The newsroom you ran in class, as a swimlane flowchart. Follow the arrows from Story assigned to Story published." x="80" y="187" width="4840" height="39" />
+    <shape-with-text id="5:480" x="80" y="320" width="4740" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:484" x="80" y="320" width="260" height="340" name="SQUARE">Editor-in-chief</shape-with-text>
+    <shape-with-text id="5:488" x="80" y="660" width="4740" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:492" x="80" y="660" width="260" height="340" name="SQUARE">Reporter</shape-with-text>
+    <shape-with-text id="5:496" x="80" y="1000" width="4740" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:500" x="80" y="1000" width="260" height="340" name="SQUARE">Fact-checker</shape-with-text>
+    <shape-with-text id="5:504" x="80" y="1340" width="4740" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:508" x="80" y="1340" width="260" height="340" name="SQUARE">Copy editor</shape-with-text>
+    <shape-with-text id="5:512" x="80" y="1680" width="4740" height="340" name="SQUARE"></shape-with-text>
+    <shape-with-text id="5:516" x="80" y="1680" width="260" height="340" name="SQUARE">Headline writer</shape-with-text>
+    <shape-with-text id="5:520" x="440" y="415" width="280" height="150" name="ELLIPSE">Story assigned</shape-with-text>
+    <shape-with-text id="5:523" x="840" y="755" width="280" height="150" name="PARALLELOGRAM_RIGHT">Press release, notes, fact sheet</shape-with-text>
+    <connector id="5:572" x="580" y="571" connectorStart="5:520" connectorStartCap="NONE" connectorEnd="5:523" connectorEndCap="ARROW_LINES">Topic</connector>
+    <shape-with-text id="5:527" x="1240" y="755" width="280" height="150" name="SQUARE">Write the draft</shape-with-text>
+    <connector id="5:576" x="1096.60009765625" y="807" connectorStart="5:523" connectorStartCap="NONE" connectorEnd="5:527" connectorEndCap="ARROW_LINES">Sources</connector>
+    <shape-with-text id="5:531" x="1640" y="755" width="280" height="150" name="DOCUMENT_SINGLE">Draft story</shape-with-text>
+    <connector id="5:580" x="1526" y="830" connectorStart="5:527" connectorStartCap="NONE" connectorEnd="5:531" connectorEndCap="ARROW_LINES"></connector>
+    <shape-with-text id="5:535" x="2040" y="1095" width="280" height="150" name="SQUARE">Check every claim</shape-with-text>
+    <connector id="5:584" x="1926" y="830" connectorStart="5:531" connectorStartCap="NONE" connectorEnd="5:535" connectorEndCap="ARROW_LINES">Draft</connector>
+    <shape-with-text id="5:539" x="2430" y="1055" width="300" height="230" name="DIAMOND">Anything Wrong or Unverified?</shape-with-text>
+    <connector id="5:588" x="2326" y="1170" connectorStart="5:535" connectorStartCap="NONE" connectorEnd="5:539" connectorEndCap="ARROW_LINES"></connector>
+    <shape-with-text id="5:543" x="2440" y="755" width="280" height="150" name="SQUARE">Fix flagged facts</shape-with-text>
+    <connector id="5:596" x="2119.5" y="830" connectorStart="5:543" connectorStartCap="NONE" connectorEnd="5:535" connectorEndCap="ARROW_LINES">Fixed draft</connector>
+    <connector id="5:592" x="2553" y="911" connectorStart="5:539" connectorStartCap="NONE" connectorEnd="5:543" connectorEndCap="ARROW_LINES">Yes</connector>
+    <shape-with-text id="5:547" x="2840" y="1435" width="280" height="150" name="PREDEFINED_PROCESS">Apply the style guide</shape-with-text>
+    <connector id="5:600" x="2580" y="1291" connectorStart="5:539" connectorStartCap="NONE" connectorEnd="5:547" connectorEndCap="ARROW_LINES">No</connector>
+    <shape-with-text id="5:553" x="3240" y="1775" width="280" height="150" name="PREDEFINED_PROCESS">Write three headlines</shape-with-text>
+    <connector id="5:604" x="2917.5" y="1591" connectorStart="5:547" connectorStartCap="NONE" connectorEnd="5:553" connectorEndCap="ARROW_LINES">Clean draft</connector>
+    <shape-with-text id="5:559" x="3630" y="375" width="300" height="230" name="DIAMOND">Approve?</shape-with-text>
+    <connector id="5:616" x="1380" y="381" connectorStart="5:559" connectorStartCap="NONE" connectorEnd="5:527" connectorEndCap="ARROW_LINES">No: sends it back</connector>
+    <connector id="5:608" x="3526" y="611" connectorStart="5:553" connectorStartCap="NONE" connectorEnd="5:559" connectorEndCap="ARROW_LINES">Draft and headlines</connector>
+    <shape-with-text id="5:563" x="4040" y="415" width="280" height="150" name="ENG_DATABASE">Published stories</shape-with-text>
+    <connector id="5:612" x="3936" y="467" connectorStart="5:559" connectorStartCap="NONE" connectorEnd="5:563" connectorEndCap="ARROW_LINES">Yes</connector>
+    <shape-with-text id="5:569" x="4440" y="415" width="280" height="150" name="ELLIPSE">Story published</shape-with-text>
+    <connector id="5:620" x="4326" y="490" connectorStart="5:563" connectorStartCap="NONE" connectorEnd="5:569" connectorEndCap="ARROW_LINES"></connector>
+    <text id="5:624" name="Stop after two rounds" x="2740" y="765" width="209" height="24" />
+    <text id="5:625" name="Read it with the shape key: the fact-check loop is a decision, the style guide and headline rules are repeatable methods, and the editor-in-chief&#39;s approval is the decision that stays with a person." x="80" y="2080" width="4840" height="34" />
+  </section>
+  <section id="6:463" name="Agent System" x="0" y="19162" width="4400" height="3862">
+    <frame id="2063:1217" name="Group 1" x="120" y="2342" width="4248" height="1360">
+      <shape-with-text id="2050:1149" x="120" y="2342" width="4248" height="340" name="SQUARE"></shape-with-text>
+      <shape-with-text id="2050:1150" x="120" y="2682" width="4248" height="340" name="SQUARE"></shape-with-text>
+      <shape-with-text id="2050:1151" x="120" y="3022" width="4248" height="340" name="SQUARE"></shape-with-text>
+      <shape-with-text id="2050:1152" x="120" y="3362" width="4248" height="340" name="SQUARE"></shape-with-text>
+    </frame>
+    <text id="6:464" name="7. Agent System" x="80" y="68" width="692" height="107" />
+    <text id="6:465" name="Used in Milestone 2. Turn each piece of your human system into a building block of an agent system." x="80" y="187" width="4240" height="39" />
+    <frame id="6:466" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="6:467" name="WHAT IT IS" x="36" y="32" width="4168" height="24" />
+      <text id="6:468" name="Each role can become an agent. Each method can become a skill. Each rule becomes an instruction or a check. Each judgment call stays with a person." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="6:469" name="Frame" x="80" y="481" width="816" height="217">
+      <text id="6:470" name="BUILDING BLOCK" x="36" y="32" width="744" height="24" />
+      <text id="6:471" name="Instructions file" x="36" y="70" width="744" height="39" />
+      <text id="6:472" name="The house rules every agent reads first. In OpenCode, it&#39;s AGENTS.md" x="36" y="123" width="744" height="62" />
+    </frame>
+    <frame id="6:473" name="Frame" x="936" y="481" width="816" height="186">
+      <text id="6:474" name="BUILDING BLOCK" x="36" y="32" width="744" height="24" />
+      <text id="6:475" name="Agent" x="36" y="70" width="744" height="39" />
+      <text id="6:476" name="One role with one job and its own context, like a reporter" x="36" y="123" width="744" height="31" />
+    </frame>
+    <frame id="6:477" name="Frame" x="1792" y="481" width="816" height="217">
+      <text id="6:478" name="BUILDING BLOCK" x="36" y="32" width="744" height="24" />
+      <text id="6:479" name="Skill" x="36" y="70" width="744" height="39" />
+      <text id="6:480" name="A method any agent can load, like a style guide or a checklist" x="36" y="123" width="744" height="62" />
+    </frame>
+    <frame id="6:481" name="Frame" x="2648" y="481" width="816" height="217">
+      <text id="6:482" name="BUILDING BLOCK" x="36" y="32" width="744" height="24" />
+      <text id="6:483" name="Permissions" x="36" y="70" width="744" height="39" />
+      <text id="6:484" name="What each agent may do: read files, write files, run commands, search the web" x="36" y="123" width="744" height="62" />
+    </frame>
+    <frame id="6:485" name="Frame" x="3504" y="481" width="816" height="217">
+      <text id="6:486" name="BUILDING BLOCK" x="36" y="32" width="744" height="24" />
+      <text id="6:487" name="Human decision" x="36" y="70" width="744" height="39" />
+      <text id="6:488" name="A call that stays with you. Often a command you run, like /approve" x="36" y="123" width="744" height="62" />
+    </frame>
+    <frame id="6:489" name="Frame" x="80" y="738" width="1386.6666259765625" height="186">
+      <text id="6:490" name="HOW TO DECIDE" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="6:491" name="Make it an agent when..." x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="6:492" name="The role needs its own point of view or its own access, like a checker that can&#39;t edit" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="6:493" name="Frame" x="1506.6666259765625" y="738" width="1386.6666259765625" height="186">
+      <text id="6:494" name="HOW TO DECIDE" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="6:495" name="Make it a skill when..." x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="6:496" name="It&#39;s a procedure anyone could follow, like house style rules" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="6:497" name="Frame" x="2933.333251953125" y="738" width="1386.6666259765625" height="186">
+      <text id="6:498" name="HOW TO DECIDE" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="6:499" name="Keep it human when..." x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="6:500" name="It owns the final call, or a mistake would be costly to undo" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <table id="6:501" x="80" y="984" tableNumRows="7" tableNumColumns="4" width="4240" height="679">
+      <table-cell id="T6:501;6:0;6:7" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="932.7999877929688" height="79">Piece of the human system</table-cell>
+      <table-cell id="T6:501;6:0;6:8" x="932.7999877929688" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1102.4000244140625" height="79">Becomes</table-cell>
+      <table-cell id="T6:501;6:0;6:9" x="2035.199951171875" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1102.4000244140625" height="79">Allowed to</table-cell>
+      <table-cell id="T6:501;6:0;6:10" x="3137.60009765625" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="1102.4000244140625" height="79">Not allowed to</table-cell>
+      <table-cell id="T6:501;6:1;6:7" x="0" y="79" tableCellRowIndex="1" tableCellColumnIndex="0" width="932.7999877929688" height="100"></table-cell>
+      <table-cell id="T6:501;6:1;6:8" x="932.7999877929688" y="79" tableCellRowIndex="1" tableCellColumnIndex="1" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:1;6:9" x="2035.199951171875" y="79" tableCellRowIndex="1" tableCellColumnIndex="2" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:1;6:10" x="3137.60009765625" y="79" tableCellRowIndex="1" tableCellColumnIndex="3" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:2;6:7" x="0" y="179" tableCellRowIndex="2" tableCellColumnIndex="0" width="932.7999877929688" height="100"></table-cell>
+      <table-cell id="T6:501;6:2;6:8" x="932.7999877929688" y="179" tableCellRowIndex="2" tableCellColumnIndex="1" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:2;6:9" x="2035.199951171875" y="179" tableCellRowIndex="2" tableCellColumnIndex="2" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:2;6:10" x="3137.60009765625" y="179" tableCellRowIndex="2" tableCellColumnIndex="3" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:3;6:7" x="0" y="279" tableCellRowIndex="3" tableCellColumnIndex="0" width="932.7999877929688" height="100"></table-cell>
+      <table-cell id="T6:501;6:3;6:8" x="932.7999877929688" y="279" tableCellRowIndex="3" tableCellColumnIndex="1" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:3;6:9" x="2035.199951171875" y="279" tableCellRowIndex="3" tableCellColumnIndex="2" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:3;6:10" x="3137.60009765625" y="279" tableCellRowIndex="3" tableCellColumnIndex="3" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:4;6:7" x="0" y="379" tableCellRowIndex="4" tableCellColumnIndex="0" width="932.7999877929688" height="100"></table-cell>
+      <table-cell id="T6:501;6:4;6:8" x="932.7999877929688" y="379" tableCellRowIndex="4" tableCellColumnIndex="1" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:4;6:9" x="2035.199951171875" y="379" tableCellRowIndex="4" tableCellColumnIndex="2" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:4;6:10" x="3137.60009765625" y="379" tableCellRowIndex="4" tableCellColumnIndex="3" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:5;6:7" x="0" y="479" tableCellRowIndex="5" tableCellColumnIndex="0" width="932.7999877929688" height="100"></table-cell>
+      <table-cell id="T6:501;6:5;6:8" x="932.7999877929688" y="479" tableCellRowIndex="5" tableCellColumnIndex="1" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:5;6:9" x="2035.199951171875" y="479" tableCellRowIndex="5" tableCellColumnIndex="2" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:5;6:10" x="3137.60009765625" y="479" tableCellRowIndex="5" tableCellColumnIndex="3" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:6;6:7" x="0" y="579" tableCellRowIndex="6" tableCellColumnIndex="0" width="932.7999877929688" height="100"></table-cell>
+      <table-cell id="T6:501;6:6;6:8" x="932.7999877929688" y="579" tableCellRowIndex="6" tableCellColumnIndex="1" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:6;6:9" x="2035.199951171875" y="579" tableCellRowIndex="6" tableCellColumnIndex="2" width="1102.4000244140625" height="100"></table-cell>
+      <table-cell id="T6:501;6:6;6:10" x="3137.60009765625" y="579" tableCellRowIndex="6" tableCellColumnIndex="3" width="1102.4000244140625" height="100"></table-cell>
+    </table>
+    <text id="6:558" name="Quick check: if a checker can edit what it checks, it isn&#39;t an independent check. If two agents always run together with the same permissions, they may be one agent." x="80" y="1703" width="4240" height="34" />
+    <table id="2041:1680" x="80" y="1062" tableNumRows="9" tableNumColumns="4" width="4240" height="720">
+      <table-cell id="T2041:1680;2041:11;2041:20" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="1060" height="76">House rules</table-cell>
+      <table-cell id="T2041:1680;2041:11;2041:21" x="1060" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1060" height="76">AGENTS.md</table-cell>
+      <table-cell id="T2041:1680;2041:11;2041:22" x="2120" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1060" height="76">Be read first by the agent</table-cell>
+      <table-cell id="T2041:1680;2041:11;2041:23" x="3180" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="1060" height="76">Be edited by the agent</table-cell>
+      <table-cell id="T2041:1680;2041:12;2041:20" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="1060" height="76">Settings file (checks and thresholds)</table-cell>
+      <table-cell id="T2041:1680;2041:12;2041:21" x="1060" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="1060" height="76">Stored file</table-cell>
+      <table-cell id="T2041:1680;2041:12;2041:22" x="2120" y="76" tableCellRowIndex="1" tableCellColumnIndex="2" width="1060" height="76">Be read by the screener</table-cell>
+      <table-cell id="T2041:1680;2041:12;2041:23" x="3180" y="76" tableCellRowIndex="1" tableCellColumnIndex="3" width="1060" height="76">Be edited by the agent</table-cell>
+      <table-cell id="T2041:1680;2041:13;2041:20" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="1060" height="76">Flag rules</table-cell>
+      <table-cell id="T2041:1680;2041:13;2041:21" x="1060" y="152" tableCellRowIndex="2" tableCellColumnIndex="1" width="1060" height="76">Skill: comp-checks</table-cell>
+      <table-cell id="T2041:1680;2041:13;2041:22" x="2120" y="152" tableCellRowIndex="2" tableCellColumnIndex="2" width="1060" height="76">Be loaded by the screener</table-cell>
+      <table-cell id="T2041:1680;2041:13;2041:23" x="3180" y="152" tableCellRowIndex="2" tableCellColumnIndex="3" width="1060" height="76">No limits</table-cell>
+      <table-cell id="T2041:1680;2041:14;2041:20" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="1060" height="76">Analyst provides the CSV</table-cell>
+      <table-cell id="T2041:1680;2041:14;2041:21" x="1060" y="228" tableCellRowIndex="3" tableCellColumnIndex="1" width="1060" height="76">Human</table-cell>
+      <table-cell id="T2041:1680;2041:14;2041:22" x="2120" y="228" tableCellRowIndex="3" tableCellColumnIndex="2" width="1060" height="76">Give a made-up CSV with a Source column</table-cell>
+      <table-cell id="T2041:1680;2041:14;2041:23" x="3180" y="228" tableCellRowIndex="3" tableCellColumnIndex="3" width="1060" height="76">No limits</table-cell>
+      <table-cell id="T2041:1680;2041:15;2041:20" x="0" y="304" tableCellRowIndex="4" tableCellColumnIndex="0" width="1060" height="76">Screening each comp</table-cell>
+      <table-cell id="T2041:1680;2041:15;2041:21" x="1060" y="304" tableCellRowIndex="4" tableCellColumnIndex="1" width="1060" height="76">Agent: comp-screener</table-cell>
+      <table-cell id="T2041:1680;2041:15;2041:22" x="2120" y="304" tableCellRowIndex="4" tableCellColumnIndex="2" width="1060" height="76">Read the CSV and settings file; write green, yellow or red with a one-line reason</table-cell>
+      <table-cell id="T2041:1680;2041:15;2041:23" x="3180" y="304" tableCellRowIndex="4" tableCellColumnIndex="3" width="1060" height="76">Edit the CSV; search the web; contact anyone; give a value; approve its own flags</table-cell>
+      <table-cell id="T2041:1680;2041:16;2041:20" x="0" y="380" tableCellRowIndex="5" tableCellColumnIndex="0" width="1060" height="76">Run screening</table-cell>
+      <table-cell id="T2041:1680;2041:16;2041:21" x="1060" y="380" tableCellRowIndex="5" tableCellColumnIndex="1" width="1060" height="76">Command: /screen</table-cell>
+      <table-cell id="T2041:1680;2041:16;2041:22" x="2120" y="380" tableCellRowIndex="5" tableCellColumnIndex="2" width="1060" height="76">Run the screener on the CSV and settings file</table-cell>
+      <table-cell id="T2041:1680;2041:16;2041:23" x="3180" y="380" tableCellRowIndex="5" tableCellColumnIndex="3" width="1060" height="76">Publish anything</table-cell>
+      <table-cell id="T2041:1680;2041:17;2041:20" x="0" y="456" tableCellRowIndex="6" tableCellColumnIndex="0" width="1060" height="112">Analyst reviews flags</table-cell>
+      <table-cell id="T2041:1680;2041:17;2041:21" x="1060" y="456" tableCellRowIndex="6" tableCellColumnIndex="1" width="1060" height="112">Human</table-cell>
+      <table-cell id="T2041:1680;2041:17;2041:22" x="2120" y="456" tableCellRowIndex="6" tableCellColumnIndex="2" width="1060" height="112">Approve or correct flags; collect missing data; call the deal parties; comment on yellows; decide sale-leaseback / arm’s length</table-cell>
+      <table-cell id="T2041:1680;2041:17;2041:23" x="3180" y="456" tableCellRowIndex="6" tableCellColumnIndex="3" width="1060" height="112">No limits</table-cell>
+      <table-cell id="T2041:1680;2041:18;2041:20" x="0" y="568" tableCellRowIndex="7" tableCellColumnIndex="0" width="1060" height="76">Senior valuer’s selection</table-cell>
+      <table-cell id="T2041:1680;2041:18;2041:21" x="1060" y="568" tableCellRowIndex="7" tableCellColumnIndex="1" width="1060" height="76">Human</table-cell>
+      <table-cell id="T2041:1680;2041:18;2041:22" x="2120" y="568" tableCellRowIndex="7" tableCellColumnIndex="2" width="1060" height="76">See the approved sheet only; pick 3-5 comps; set the value</table-cell>
+      <table-cell id="T2041:1680;2041:18;2041:23" x="3180" y="568" tableCellRowIndex="7" tableCellColumnIndex="3" width="1060" height="76">See the raw list</table-cell>
+      <table-cell id="T2041:1680;2041:19;2041:20" x="0" y="644" tableCellRowIndex="8" tableCellColumnIndex="0" width="1060" height="76">Reviewer</table-cell>
+      <table-cell id="T2041:1680;2041:19;2041:21" x="1060" y="644" tableCellRowIndex="8" tableCellColumnIndex="1" width="1060" height="76">Human</table-cell>
+      <table-cell id="T2041:1680;2041:19;2041:22" x="2120" y="644" tableCellRowIndex="8" tableCellColumnIndex="2" width="1060" height="76">Check comps, math and sources; send questions back</table-cell>
+      <table-cell id="T2041:1680;2041:19;2041:23" x="3180" y="644" tableCellRowIndex="8" tableCellColumnIndex="3" width="1060" height="76">Change flags or comps</table-cell>
+    </table>
+    <text id="2050:1108" name="Your system map" x="120" y="1920" width="406" height="58" />
+    <text id="2050:1109" name="Rename each lane with an agent from your agent cards, or a person who makes a call. Start with an oval and end with an oval. A check goes in an agent&#39;s lane, and a human decision goes in a person&#39;s lane. Label every arrow with what gets passed along. The shapes mean the same thing as the key in section 6. Add or remove lanes as you need." x="120" y="2000" width="4160" height="68" />
+    <shape-with-text id="2050:1110" x="120" y="2110" width="280" height="150" name="ELLIPSE">Start or End</shape-with-text>
+    <shape-with-text id="2050:1111" x="460" y="2110" width="280" height="150" name="SQUARE">Step</shape-with-text>
+    <shape-with-text id="2050:1112" x="800" y="2085" width="280" height="200" name="DIAMOND">Decision?</shape-with-text>
+    <shape-with-text id="2050:1113" x="1140" y="2110" width="280" height="150" name="PARALLELOGRAM_RIGHT">Input or Output</shape-with-text>
+    <shape-with-text id="2050:1114" x="1480" y="2110" width="280" height="150" name="DOCUMENT_SINGLE">Document</shape-with-text>
+    <shape-with-text id="2050:1115" x="1820" y="2110" width="280" height="150" name="ENG_DATABASE">Stored data</shape-with-text>
+    <shape-with-text id="2050:1116" x="2160" y="2110" width="280" height="150" name="PREDEFINED_PROCESS">Repeatable method</shape-with-text>
+    <shape-with-text id="2050:1117" x="120" y="2340" width="260" height="340" name="SQUARE">Analyst (Sophie)</shape-with-text>
+    <shape-with-text id="2050:1118" x="120" y="2680" width="260" height="340" name="SQUARE">comp-screener (agent)</shape-with-text>
+    <shape-with-text id="2050:1119" x="120" y="3020" width="260" height="340" name="SQUARE">Senior valuer</shape-with-text>
+    <shape-with-text id="2050:1120" x="120" y="3360" width="260" height="340" name="SQUARE">Reviewer</shape-with-text>
+    <text id="2050:1121" name="Quick check: every human decision in your Milestone 1 Final shows up as a diamond in a person&#39;s lane. If an agent&#39;s lane has a call only a person should make, move it." x="120" y="3740" width="4160" height="34" />
+    <shape-with-text id="2059:1224" x="400" y="2425" width="260" height="175" name="ELLIPSE">Comp request assigned</shape-with-text>
+    <shape-with-text id="2059:1227" x="800" y="2430" width="240" height="165" name="SQUARE">Export 20-30 comps, add Source column; set flag thresholds</shape-with-text>
+    <connector id="2059:1284" x="665.5" y="2493" connectorStart="2059:1224" connectorStartCap="NONE" connectorEnd="2059:1227" connectorEndCap="ARROW_LINES">Comp request</connector>
+    <shape-with-text id="2059:1231" x="2000" y="2420" width="240" height="185" name="DIAMOND">Approve each flag?</shape-with-text>
+    <shape-with-text id="2059:1235" x="2440" y="2432" width="240" height="165" name="SQUARE">Collect missing data, call the deal parties</shape-with-text>
+    <connector id="2059:1308" x="2245.5" y="2494" connectorStart="2059:1231" connectorStartCap="NONE" connectorEnd="2059:1235" connectorEndCap="ARROW_LINES">Flags + comments</connector>
+    <shape-with-text id="2059:1239" x="2880" y="2420" width="320" height="190" name="DIAMOND">Sale-leaseback or arm&#39;s length?</shape-with-text>
+    <connector id="2059:1312" x="2685.5" y="2495.5" connectorStart="2059:1235" connectorStartCap="NONE" connectorEnd="2059:1239" connectorEndCap="ARROW_LINES">Missing data + facts</connector>
+    <shape-with-text id="2059:1243" x="3308" y="2432" width="240" height="165" name="DOCUMENT_SINGLE">Approved comp sheet: green + commented yellow</shape-with-text>
+    <connector id="2059:1316" x="3205.5" y="2495" connectorStart="2059:1239" connectorStartCap="NONE" connectorEnd="2059:1243" connectorEndCap="ARROW_LINES">Final call</connector>
+    <shape-with-text id="2059:1247" x="800" y="2770" width="240" height="165" name="PARALLELOGRAM_RIGHT">sales-comps.csv + settings.yaml</shape-with-text>
+    <connector id="2059:1288" x="789.5" y="2600.5" connectorStart="2059:1227" connectorStartCap="NONE" connectorEnd="2059:1247" connectorEndCap="ARROW_LINES">sales-comps.csv + settings.yaml</connector>
+    <shape-with-text id="2059:1251" x="1200" y="2770" width="240" height="165" name="PREDEFINED_PROCESS">Skill comp-checks: one flag + reason per comp</shape-with-text>
+    <connector id="2059:1292" x="1020.2999877929688" y="2833" connectorStart="2059:1247" connectorStartCap="NONE" connectorEnd="2059:1251" connectorEndCap="ARROW_LINES">Comps + rules</connector>
+    <shape-with-text id="2059:1257" x="1600" y="2760" width="240" height="185" name="DIAMOND">Skill comp-audit passes?</shape-with-text>
+    <connector id="2059:1296" x="1445.5" y="2833" connectorStart="2059:1251" connectorStartCap="NONE" connectorEnd="2059:1257" connectorEndCap="ARROW_LINES">Screened rows</connector>
+    <shape-with-text id="2059:1261" x="2000" y="2770" width="240" height="165" name="DOCUMENT_SINGLE">screened-comps.csv + footer</shape-with-text>
+    <connector id="2059:1304" x="2053.5" y="2610.5" connectorStart="2059:1261" connectorStartCap="NONE" connectorEnd="2059:1231" connectorEndCap="ARROW_LINES">Screened sheet</connector>
+    <connector id="2059:1300" x="1845.5" y="2833" connectorStart="2059:1257" connectorStartCap="NONE" connectorEnd="2059:1261" connectorEndCap="ARROW_LINES">Flags + reasons</connector>
+    <shape-with-text id="2059:1265" x="3308" y="3112" width="240" height="165" name="SQUARE">Pick 3-5 comps, adjust for differences</shape-with-text>
+    <connector id="2059:1320" x="3343" y="2602.5" connectorStart="2059:1243" connectorStartCap="NONE" connectorEnd="2059:1265" connectorEndCap="ARROW_LINES">Approved sheet only</connector>
+    <shape-with-text id="2059:1269" x="3708" y="3112" width="240" height="165" name="DOCUMENT_SINGLE">Sales comparison section</shape-with-text>
+    <connector id="2059:1324" x="3553.5" y="3175" connectorStart="2059:1265" connectorStartCap="NONE" connectorEnd="2059:1269" connectorEndCap="ARROW_LINES">Comps + value</connector>
+    <shape-with-text id="2059:1277" x="3708" y="3442" width="240" height="185" name="DIAMOND">Every comp supported?</shape-with-text>
+    <connector id="2060:1227" x="3428" y="3282.5" connectorStart="2059:1277" connectorStartCap="NONE" connectorEnd="2059:1265" connectorEndCap="ARROW_LINES">No: revise comps</connector>
+    <connector id="2059:1328" x="3724.5" y="3282.5" connectorStart="2059:1269" connectorStartCap="NONE" connectorEnd="2059:1277" connectorEndCap="ARROW_LINES">Sales comparison section</connector>
+    <shape-with-text id="2059:1281" x="4108" y="3447" width="260" height="175" name="ELLIPSE">Report to client</shape-with-text>
+    <connector id="2059:1332" x="3953.5" y="3515" connectorStart="2059:1277" connectorStartCap="NONE" connectorEnd="2059:1281" connectorEndCap="ARROW_LINES">Yes: supported</connector>
+  </section>
+  <section id="6:559" name="Example 7: Agent System" x="5400" y="19162" width="4400" height="1371">
+    <text id="6:560" name="Example 7: Agent System" x="80" y="68" width="1091" height="107" />
+    <text id="6:561" name="How the newsroom you ran was built from its human system." x="80" y="187" width="4240" height="39" />
+    <table id="6:562" x="80" y="286" tableNumRows="8" tableNumColumns="4" width="4240" height="779">
+      <table-cell id="T6:562;6:11;6:19" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="932.7999877929688" height="79">Piece of the human system</table-cell>
+      <table-cell id="T6:562;6:11;6:20" x="932.7999877929688" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1102.4000244140625" height="79">Becomes</table-cell>
+      <table-cell id="T6:562;6:11;6:21" x="2035.199951171875" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1102.4000244140625" height="79">Allowed to</table-cell>
+      <table-cell id="T6:562;6:11;6:22" x="3137.60009765625" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="1102.4000244140625" height="79">Not allowed to</table-cell>
+      <table-cell id="T6:562;6:12;6:19" x="0" y="79" tableCellRowIndex="1" tableCellColumnIndex="0" width="932.7999877929688" height="100">Newsroom handbook</table-cell>
+      <table-cell id="T6:562;6:12;6:20" x="932.7999877929688" y="79" tableCellRowIndex="1" tableCellColumnIndex="1" width="1102.4000244140625" height="100">Instructions file: AGENTS.md</table-cell>
+      <table-cell id="T6:562;6:12;6:21" x="2035.199951171875" y="79" tableCellRowIndex="1" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Be read by every agent first</table-cell>
+      <table-cell id="T6:562;6:12;6:22" x="3137.60009765625" y="79" tableCellRowIndex="1" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Nothing to limit</table-cell>
+      <table-cell id="T6:562;6:13;6:19" x="0" y="179" tableCellRowIndex="2" tableCellColumnIndex="0" width="932.7999877929688" height="100">Reporter</table-cell>
+      <table-cell id="T6:562;6:13;6:20" x="932.7999877929688" y="179" tableCellRowIndex="2" tableCellColumnIndex="1" width="1102.4000244140625" height="100">Agent: reporter</table-cell>
+      <table-cell id="T6:562;6:13;6:21" x="2035.199951171875" y="179" tableCellRowIndex="2" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Read sources, write drafts, load the style guide</table-cell>
+      <table-cell id="T6:562;6:13;6:22" x="3137.60009765625" y="179" tableCellRowIndex="2" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Run commands, search the web</table-cell>
+      <table-cell id="T6:562;6:14;6:19" x="0" y="279" tableCellRowIndex="3" tableCellColumnIndex="0" width="932.7999877929688" height="100">Fact-checker</table-cell>
+      <table-cell id="T6:562;6:14;6:20" x="932.7999877929688" y="279" tableCellRowIndex="3" tableCellColumnIndex="1" width="1102.4000244140625" height="100">Agent: fact-checker</table-cell>
+      <table-cell id="T6:562;6:14;6:21" x="2035.199951171875" y="279" tableCellRowIndex="3" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Read and search files, report a verdict for every claim</table-cell>
+      <table-cell id="T6:562;6:14;6:22" x="3137.60009765625" y="279" tableCellRowIndex="3" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Edit any file, run commands, search the web</table-cell>
+      <table-cell id="T6:562;6:15;6:19" x="0" y="379" tableCellRowIndex="4" tableCellColumnIndex="0" width="932.7999877929688" height="100">Copy editor</table-cell>
+      <table-cell id="T6:562;6:15;6:20" x="932.7999877929688" y="379" tableCellRowIndex="4" tableCellColumnIndex="1" width="1102.4000244140625" height="100">Skill: style-guide</table-cell>
+      <table-cell id="T6:562;6:15;6:21" x="2035.199951171875" y="379" tableCellRowIndex="4" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Be loaded by any agent</table-cell>
+      <table-cell id="T6:562;6:15;6:22" x="3137.60009765625" y="379" tableCellRowIndex="4" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Nothing to limit</table-cell>
+      <table-cell id="T6:562;6:16;6:19" x="0" y="479" tableCellRowIndex="5" tableCellColumnIndex="0" width="932.7999877929688" height="100">Headline writer</table-cell>
+      <table-cell id="T6:562;6:16;6:20" x="932.7999877929688" y="479" tableCellRowIndex="5" tableCellColumnIndex="1" width="1102.4000244140625" height="100">Skill: headline-rules</table-cell>
+      <table-cell id="T6:562;6:16;6:21" x="2035.199951171875" y="479" tableCellRowIndex="5" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Be loaded after the fact-check passes</table-cell>
+      <table-cell id="T6:562;6:16;6:22" x="3137.60009765625" y="479" tableCellRowIndex="5" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Nothing to limit</table-cell>
+      <table-cell id="T6:562;6:17;6:19" x="0" y="579" tableCellRowIndex="6" tableCellColumnIndex="0" width="932.7999877929688" height="100">Managing editor</table-cell>
+      <table-cell id="T6:562;6:17;6:20" x="932.7999877929688" y="579" tableCellRowIndex="6" tableCellColumnIndex="1" width="1102.4000244140625" height="100">Command: /story</table-cell>
+      <table-cell id="T6:562;6:17;6:21" x="2035.199951171875" y="579" tableCellRowIndex="6" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Hand work from the reporter to the fact-checker and back</table-cell>
+      <table-cell id="T6:562;6:17;6:22" x="3137.60009765625" y="579" tableCellRowIndex="6" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Publish anything</table-cell>
+      <table-cell id="T6:562;6:18;6:19" x="0" y="679" tableCellRowIndex="7" tableCellColumnIndex="0" width="932.7999877929688" height="100">Editor-in-chief</table-cell>
+      <table-cell id="T6:562;6:18;6:20" x="932.7999877929688" y="679" tableCellRowIndex="7" tableCellColumnIndex="1" width="1102.4000244140625" height="100">You, with /approve</table-cell>
+      <table-cell id="T6:562;6:18;6:21" x="2035.199951171875" y="679" tableCellRowIndex="7" tableCellColumnIndex="2" width="1102.4000244140625" height="100">Make the final call to publish</table-cell>
+      <table-cell id="T6:562;6:18;6:22" x="3137.60009765625" y="679" tableCellRowIndex="7" tableCellColumnIndex="3" width="1102.4000244140625" height="100">Nothing. It&#39;s your call</table-cell>
+    </table>
+    <frame id="6:627" name="Frame" x="80" y="1105" width="4240" height="186">
+      <text id="6:628" name="IN THE NEWSROOM FOLDER" x="36" y="32" width="4168" height="24" />
+      <text id="6:629" name="AGENTS.md, .opencode/agents (reporter, fact-checker), .opencode/skills (style-guide, headline-rules), .opencode/commands (story, factcheck, approve), and sources" x="36" y="70" width="4168" height="39" />
+      <text id="6:630" name="Every building block is a plain text file you can open in Plainpage and read." x="36" y="123" width="4168" height="31" />
+    </frame>
+  </section>
+  <section id="6:631" name="How to Use This Board" x="5400" y="0" width="4400" height="1354">
+    <text id="6:632" name="How to Use This Board" x="80" y="68" width="969" height="107" />
+    <text id="6:633" name="One board for the whole course. You add to it every week." x="80" y="187" width="4240" height="39" />
+    <frame id="6:634" name="Frame" x="80" y="290" width="2100" height="186">
+      <text id="6:635" name="STEP 1" x="36" y="32" width="2028" height="24" />
+      <text id="6:636" name="Make your own copy" x="36" y="70" width="2028" height="39" />
+      <text id="6:637" name="Open the board link in Canvas. Click the board name at the top, then Duplicate. Rename your copy with your name." x="36" y="123" width="2028" height="31" />
+    </frame>
+    <frame id="6:638" name="Frame" x="2220" y="290" width="2100" height="186">
+      <text id="6:639" name="STEP 2" x="36" y="32" width="2028" height="24" />
+      <text id="6:640" name="Work top to bottom" x="36" y="70" width="2028" height="39" />
+      <text id="6:641" name="Each section is one template, in the order you&#39;ll use it. The heading says which assignment uses it." x="36" y="123" width="2028" height="31" />
+    </frame>
+    <frame id="6:642" name="Frame" x="80" y="516" width="2100" height="217">
+      <text id="6:643" name="STEP 3" x="36" y="32" width="2028" height="24" />
+      <text id="6:644" name="Check the examples beside it" x="36" y="70" width="2028" height="39" />
+      <text id="6:645" name="Across from each template are two examples: the newsroom you ran in class, and Maya, a made-up student doing the same assignment. Match their level of detail, not their content." x="36" y="123" width="2028" height="62" />
+    </frame>
+    <frame id="6:646" name="Frame" x="2220" y="516" width="2100" height="186">
+      <text id="6:647" name="STEP 4" x="36" y="32" width="2028" height="24" />
+      <text id="6:648" name="Share a view link" x="36" y="70" width="2028" height="39" />
+      <text id="6:649" name="Click Share, set link access to Anyone with the link, can view, then Copy link. Paste it where the assignment asks." x="36" y="123" width="2028" height="31" />
+    </frame>
+    <frame id="6:650" name="Frame" x="80" y="742" width="4240" height="155">
+      <text id="6:651" name="THE BIG IDEA" x="36" y="32" width="4168" height="24" />
+      <text id="6:652" name="Understand the human system before you build the agent system. If a person or team does a job today, agents can learn to do that same job." x="36" y="70" width="4168" height="53" />
+    </frame>
+  </section>
+  <section id="11:591" name="Your Research Doc" x="0" y="3203" width="4400" height="1126">
+    <text id="11:592" name="Your Research Doc" x="80" y="68" width="812" height="107" />
+    <text id="11:593" name="Used in Milestone 1. The words behind your maps live in a Google Doc. Link it here so your research and your board stay together." x="80" y="187" width="4240" height="39" />
+    <frame id="11:594" name="Frame" x="80" y="286" width="4240" height="155">
+      <text id="11:595" name="WHAT IT IS" x="36" y="32" width="4168" height="24" />
+      <text id="11:596" name="A Google Doc with your problem, your research log, and what you learned. The maps in sections 2 to 5 should match what your research found." x="36" y="70" width="4168" height="53" />
+    </frame>
+    <frame id="11:597" name="Frame" x="80" y="481" width="1386.6666259765625" height="186">
+      <text id="11:598" name="PART 1" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="11:599" name="The problem" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="11:600" name="Who has it, the job they&#39;re trying to get done, and where it goes wrong. Updated from Assignment 1" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="11:601" name="Frame" x="1506.6666259765625" y="481" width="1386.6666259765625" height="217">
+      <text id="11:602" name="PART 2" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="11:603" name="Research log" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="11:604" name="One row for each conversation, observation, or source: who or what, what they said, and what you concluded" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="11:605" name="Frame" x="2933.333251953125" y="481" width="1386.6666259765625" height="186">
+      <text id="11:606" name="PART 3" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="11:607" name="What I learned" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="11:608" name="What surprised you, what changed since Assignment 1, and your biggest open question" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="11:609" name="Frame" x="80" y="738" width="2100" height="234">
+      <text id="11:610" name="YOUR MILESTONE 1 DOC" x="36" y="32" width="2028" height="24" />
+      <text id="11:611" name="Milestone 1: Problem and Systems Brief" x="36" y="70" width="2028" height="39" />
+      <text id="11:612" name="Make your copy, fill in Parts 1 to 3, and paste your board link in Part 4. You submit the doc link in Canvas. The doc and this board are graded together." x="36" y="123" width="2028" height="31" />
+      <text id="11:613" name="Make a copy of the Milestone 1 template ↗" x="36" y="168" width="2028" height="34" />
+    </frame>
+    <frame id="11:614" name="Frame" x="2220" y="738" width="2100" height="234">
+      <text id="11:615" name="LINK TO YOUR MILESTONE 1 DOC" x="37" y="33" width="2026" height="24" />
+      <text id="11:616" name="https://docs.google.com/document/d/1zXgbCsMfykHrXtDsPaYLMBu1Z58aOyHH2cCw5Nzc4sc/edit?usp=sharing" x="37" y="71" width="2026" height="72" />
+    </frame>
+    <text id="11:617" name="Quick check: if a map on this board shows something your research log doesn&#39;t back up, mark it Needs checking, or go find out." x="80" y="1012" width="4240" height="34" />
+  </section>
+  <section id="11:618" name="Example: Research Doc" x="5400" y="3203" width="4400" height="552">
+    <text id="11:619" name="Example: Research" x="80" y="68" width="818" height="107" />
+    <text id="11:620" name="The newsroom&#39;s research is already in its sources folder. In your project, the same kinds of research go in the research log of your Milestone 1 doc." x="80" y="187" width="4240" height="39" />
+    <frame id="11:621" name="Frame" x="80" y="286" width="1386.6666259765625" height="186">
+      <text id="11:622" name="CONVERSATION AND OBSERVATION" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="11:623" name="Reporter notes" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="11:624" name="The reporter&#39;s site visit and interview with the director. Quotes, counts, and what the reporter saw" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="11:625" name="Frame" x="1506.6666259765625" y="286" width="1386.6666259765625" height="186">
+      <text id="11:626" name="SOURCE" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="11:627" name="Press release" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="11:628" name="What the makerspace said about itself. Useful, but it has errors" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="11:629" name="Frame" x="2933.333251953125" y="286" width="1386.6666259765625" height="186">
+      <text id="11:630" name="SOURCE OF TRUTH" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="11:631" name="Fact sheet" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="11:632" name="Confirmed by the makerspace board. When sources disagree, this one wins" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+  </section>
+  <section id="12:583" name="Student Example: Maya" x="10800" y="0" width="4400" height="888">
+    <text id="12:584" name="Meet Maya" x="80" y="68" width="472" height="107" />
+    <text id="12:585" name="A made-up student, used as the example submission for every assignment. This column shows what a real student&#39;s board looks like." x="80" y="187" width="4240" height="39" />
+    <frame id="12:586" name="Frame" x="80" y="286" width="1386.6666259765625" height="217">
+      <text id="12:587" name="WHO SHE IS" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:588" name="Publicity chair of a hiking club" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:589" name="Every week the club runs one Saturday hike. Maya gets the trip details to members in four places: GroupMe, the weekly email, Instagram, and the signup form" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="12:590" name="Frame" x="1506.6666259765625" y="286" width="1386.6666259765625" height="217">
+      <text id="12:591" name="WHY SHE&#39;S HERE" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:592" name="A student-sized project" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:593" name="The newsroom shows a finished system. Maya shows what your own work looks like along the way: rough, specific, and based on her own research" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="12:594" name="Frame" x="2933.333251953125" y="286" width="1386.6666259765625" height="217">
+      <text id="12:595" name="HOW TO USE HER" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:596" name="Match the level of detail" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:597" name="Use Maya to see how much to write and how specific to be. Your content will be different, because your problem is different" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="12:598" name="Frame" x="80" y="543" width="2100" height="265">
+      <text id="12:599" name="MAYA&#39;S ASSIGNMENT 1 DOC" x="36" y="32" width="2028" height="24" />
+      <text id="12:600" name="Assignment 1: Problem Space Exploration (example)" x="36" y="70" width="2028" height="39" />
+      <text id="12:601" name="Her full Assignment 1: three problem spaces, her lead pick, how the work gets done today, the AI feasibility check, and her call. Open it to see a complete submission." x="36" y="123" width="2028" height="62" />
+      <text id="12:602" name="Open Maya&#39;s Assignment 1 ↗" x="36" y="199" width="2028" height="34" />
+    </frame>
+    <frame id="12:603" name="Frame" x="2220" y="543" width="2100" height="265">
+      <text id="12:604" name="MAYA&#39;S MILESTONE 1 DOC" x="36" y="32" width="2028" height="24" />
+      <text id="12:605" name="Milestone 1 Draft: Problem and Systems Brief (example)" x="36" y="70" width="2028" height="39" />
+      <text id="12:606" name="Her problem, her research log with two conversations, an observation, and a source, and what she learned. The maps in her column below match this research." x="36" y="123" width="2028" height="31" />
+      <text id="12:607" name="Open Maya&#39;s Milestone 1 doc ↗" x="36" y="168" width="2028" height="34" />
+    </frame>
+  </section>
+  <section id="12:608" name="Maya 1: Assignment 1" x="10800" y="1554" width="4400" height="1449">
+    <text id="12:609" name="Maya 1: Problem Space" x="80" y="68" width="988" height="107" />
+    <text id="12:610" name="Maya&#39;s Assignment 1, summarized. The full version is in her doc, linked at the bottom of this section." x="80" y="187" width="4240" height="39" />
+    <frame id="12:611" name="Frame" x="80" y="286" width="4240" height="208">
+      <text id="12:612" name="FORMULA, FILLED IN" x="36" y="32" width="4168" height="24" />
+      <text id="12:613" name="Maya needs to get each week&#39;s hike details to members in four places, but details change after she posts and she has to fix every place by hand. A system could produce a GroupMe message, an email section, and an Instagram caption from the trip chair&#39;s notes." x="36" y="70" width="4168" height="106" />
+    </frame>
+    <table id="12:614" x="80" y="534" tableNumRows="4" tableNumColumns="4" width="4240" height="304">
+      <table-cell id="T12:614;12:0;12:4" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="254.39999389648438" height="76">#</table-cell>
+      <table-cell id="T12:614;12:0;12:5" x="254.39999389648438" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1441.5999755859375" height="76">The problem space</table-cell>
+      <table-cell id="T12:614;12:0;12:6" x="1696" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1060" height="76">Who lives with it</table-cell>
+      <table-cell id="T12:614;12:0;12:7" x="2756" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="1484" height="76">Why she cares</table-cell>
+      <table-cell id="T12:614;12:1;12:4" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="254.39999389648438" height="76">1</table-cell>
+      <table-cell id="T12:614;12:1;12:5" x="254.39999389648438" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="1441.5999755859375" height="76">Promoting her club&#39;s weekly hikes</table-cell>
+      <table-cell id="T12:614;12:1;12:6" x="1696" y="76" tableCellRowIndex="1" tableCellColumnIndex="2" width="1060" height="76">Club officers and members</table-cell>
+      <table-cell id="T12:614;12:1;12:7" x="2756" y="76" tableCellRowIndex="1" tableCellColumnIndex="3" width="1484" height="76">She spends 3+ hours a week posting the same trip in four places</table-cell>
+      <table-cell id="T12:614;12:2;12:4" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="254.39999389648438" height="76">2</table-cell>
+      <table-cell id="T12:614;12:2;12:5" x="254.39999389648438" y="152" tableCellRowIndex="2" tableCellColumnIndex="1" width="1441.5999755859375" height="76">Turning lecture notes into practice questions</table-cell>
+      <table-cell id="T12:614;12:2;12:6" x="1696" y="152" tableCellRowIndex="2" tableCellColumnIndex="2" width="1060" height="76">Students in big lecture classes</table-cell>
+      <table-cell id="T12:614;12:2;12:7" x="2756" y="152" tableCellRowIndex="2" tableCellColumnIndex="3" width="1484" height="76">Her CHEM 102 exams look nothing like the homework</table-cell>
+      <table-cell id="T12:614;12:3;12:4" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="254.39999389648438" height="76">3</table-cell>
+      <table-cell id="T12:614;12:3;12:5" x="254.39999389648438" y="228" tableCellRowIndex="3" tableCellColumnIndex="1" width="1441.5999755859375" height="76">Splitting groceries and chores with roommates</table-cell>
+      <table-cell id="T12:614;12:3;12:6" x="1696" y="228" tableCellRowIndex="3" tableCellColumnIndex="2" width="1060" height="76">Students in shared apartments</table-cell>
+      <table-cell id="T12:614;12:3;12:7" x="2756" y="228" tableCellRowIndex="3" tableCellColumnIndex="3" width="1484" height="76">Venmo requests and the chore chart fall apart by week three</table-cell>
+    </table>
+    <frame id="12:647" name="Frame" x="80" y="878" width="1386.6666259765625" height="217">
+      <text id="12:648" name="HER LEAD PICK" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:649" name="Promoting club hikes" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:650" name="She already does this job every week, so she knows what a good post looks like and where it goes wrong. The officers already send her the trip details" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="12:651" name="Frame" x="1506.6666259765625" y="878" width="1386.6666259765625" height="217">
+      <text id="12:652" name="WHAT THE AI CHECK SAID" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:653" name="Doable in 8 weeks" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:654" name="Start small: turn one set of trip notes into a GroupMe message. Open question: how will the system find out when details change?" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="12:655" name="Frame" x="2933.333251953125" y="878" width="1386.6666259765625" height="217">
+      <text id="12:656" name="HER CALL" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:657" name="Keep it, but shrink it" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:658" name="First version: the GroupMe message and the email. Instagram and the graphic come later. The president still approves everything" x="36" y="123" width="1314.6666259765625" height="62" />
+    </frame>
+    <frame id="12:659" name="Frame" x="80" y="1135" width="4240" height="234">
+      <text id="12:660" name="FULL VERSION" x="36" y="32" width="4168" height="24" />
+      <text id="12:661" name="Maya&#39;s complete Assignment 1" x="36" y="70" width="4168" height="39" />
+      <text id="12:662" name="All seven parts, including her table of how the work gets done today and the full AI feasibility check." x="36" y="123" width="4168" height="31" />
+      <text id="12:663" name="Open Maya&#39;s Assignment 1 ↗" x="36" y="168" width="4168" height="34" />
+    </frame>
+  </section>
+  <section id="12:664" name="Maya: Research Doc" x="10800" y="3203" width="4400" height="1246">
+    <text id="12:665" name="Maya: Research" x="80" y="68" width="681" height="107" />
+    <text id="12:666" name="Part of Maya&#39;s Milestone 1 doc. Her research is what the maps below are built on." x="80" y="187" width="4240" height="39" />
+    <table id="12:667" x="80" y="286" tableNumRows="5" tableNumColumns="5" width="4240" height="380">
+      <table-cell id="T12:667;12:8;12:13" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="169.60000610351562" height="76">#</table-cell>
+      <table-cell id="T12:667;12:8;12:14" x="169.60000610351562" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="508.79998779296875" height="76">Type</table-cell>
+      <table-cell id="T12:667;12:8;12:15" x="678.4000244140625" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="763.2000122070312" height="76">Who or what</table-cell>
+      <table-cell id="T12:667;12:8;12:16" x="1441.5999755859375" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="1526.4000244140625" height="76">What they said or showed</table-cell>
+      <table-cell id="T12:667;12:8;12:17" x="2968" y="0" tableCellRowIndex="0" tableCellColumnIndex="4" width="1272" height="76">What she concluded</table-cell>
+      <table-cell id="T12:667;12:9;12:13" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="169.60000610351562" height="76">1</table-cell>
+      <table-cell id="T12:667;12:9;12:14" x="169.60000610351562" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="508.79998779296875" height="76">Conversation</table-cell>
+      <table-cell id="T12:667;12:9;12:15" x="678.4000244140625" y="76" tableCellRowIndex="1" tableCellColumnIndex="2" width="763.2000122070312" height="76">Interview 1, the trip chair</table-cell>
+      <table-cell id="T12:667;12:9;12:16" x="1441.5999755859375" y="76" tableCellRowIndex="1" tableCellColumnIndex="3" width="1526.4000244140625" height="76">&quot;Last week the lot at the trailhead was closed, so I changed the meetup spot Thursday night and posted it in the officer chat.&quot;</table-cell>
+      <table-cell id="T12:667;12:9;12:17" x="2968" y="76" tableCellRowIndex="1" tableCellColumnIndex="4" width="1272" height="76">Changes come after the first post, and they show up in the officer GroupMe</table-cell>
+      <table-cell id="T12:667;12:10;12:13" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="169.60000610351562" height="76">2</table-cell>
+      <table-cell id="T12:667;12:10;12:14" x="169.60000610351562" y="152" tableCellRowIndex="2" tableCellColumnIndex="1" width="508.79998779296875" height="76">Conversation</table-cell>
+      <table-cell id="T12:667;12:10;12:15" x="678.4000244140625" y="152" tableCellRowIndex="2" tableCellColumnIndex="2" width="763.2000122070312" height="76">Interview 2, a carpool driver</table-cell>
+      <table-cell id="T12:667;12:10;12:16" x="1441.5999755859375" y="152" tableCellRowIndex="2" tableCellColumnIndex="3" width="1526.4000244140625" height="76">&quot;The last time, I went to the old meetup spot because I read the Instagram post.&quot;</table-cell>
+      <table-cell id="T12:667;12:10;12:17" x="2968" y="152" tableCellRowIndex="2" tableCellColumnIndex="4" width="1272" height="76">Members each read one channel. If any channel is out of date, someone gets it wrong</table-cell>
+      <table-cell id="T12:667;12:11;12:13" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="169.60000610351562" height="76">3</table-cell>
+      <table-cell id="T12:667;12:11;12:14" x="169.60000610351562" y="228" tableCellRowIndex="3" tableCellColumnIndex="1" width="508.79998779296875" height="76">Observation</table-cell>
+      <table-cell id="T12:667;12:11;12:15" x="678.4000244140625" y="228" tableCellRowIndex="3" tableCellColumnIndex="2" width="763.2000122070312" height="76">Maya, timing herself on a Wednesday</table-cell>
+      <table-cell id="T12:667;12:11;12:16" x="1441.5999755859375" y="228" tableCellRowIndex="3" tableCellColumnIndex="3" width="1526.4000244140625" height="76">Writing took 20 minutes. Retyping took 15. Waiting for the president took 3 hours</table-cell>
+      <table-cell id="T12:667;12:11;12:17" x="2968" y="228" tableCellRowIndex="3" tableCellColumnIndex="4" width="1272" height="76">Writing isn&#39;t the slow part. Retyping and approval are</table-cell>
+      <table-cell id="T12:667;12:12;12:13" x="0" y="304" tableCellRowIndex="4" tableCellColumnIndex="0" width="169.60000610351562" height="76">4</table-cell>
+      <table-cell id="T12:667;12:12;12:14" x="169.60000610351562" y="304" tableCellRowIndex="4" tableCellColumnIndex="1" width="508.79998779296875" height="76">Source</table-cell>
+      <table-cell id="T12:667;12:12;12:15" x="678.4000244140625" y="304" tableCellRowIndex="4" tableCellColumnIndex="2" width="763.2000122070312" height="76">The officer handbook</table-cell>
+      <table-cell id="T12:667;12:12;12:16" x="1441.5999755859375" y="304" tableCellRowIndex="4" tableCellColumnIndex="3" width="1526.4000244140625" height="76">Every post needs the signup link, cost, and carpool time. The president approves everything</table-cell>
+      <table-cell id="T12:667;12:12;12:17" x="2968" y="304" tableCellRowIndex="4" tableCellColumnIndex="4" width="1272" height="76">These are rules her system must follow. Approval stays human</table-cell>
+    </table>
+    <frame id="12:718" name="Frame" x="80" y="706" width="1386.6666259765625" height="186">
+      <text id="12:719" name="WHAT SURPRISED HER" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:720" name="Approval is the slow part" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:721" name="The president&#39;s OK takes longer than all the writing put together" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="12:722" name="Frame" x="1506.6666259765625" y="706" width="1386.6666259765625" height="186">
+      <text id="12:723" name="WHAT CHANGED" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:724" name="It&#39;s about keeping places in sync" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:725" name="Her problem isn&#39;t writing faster. It&#39;s keeping four places right when details change" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="12:726" name="Frame" x="2933.333251953125" y="706" width="1386.6666259765625" height="186">
+      <text id="12:727" name="HER OPEN QUESTION" x="36" y="32" width="1314.6666259765625" height="24" />
+      <text id="12:728" name="How would a system know?" x="36" y="70" width="1314.6666259765625" height="39" />
+      <text id="12:729" name="How would it find out a detail changed, if the change is only a message in the officer chat?" x="36" y="123" width="1314.6666259765625" height="31" />
+    </frame>
+    <frame id="12:730" name="Frame" x="80" y="932" width="4240" height="234">
+      <text id="12:731" name="FULL VERSION" x="36" y="32" width="4168" height="24" />
+      <text id="12:732" name="Maya&#39;s complete Milestone 1 doc" x="36" y="70" width="4168" height="39" />
+      <text id="12:733" name="Her research log with every column, plus Part 4 with her board link." x="36" y="123" width="4168" height="31" />
+      <text id="12:734" name="Open Maya&#39;s Milestone 1 doc ↗" x="36" y="168" width="4168" height="34" />
+    </frame>
+  </section>
+  <section id="13:672" name="Maya 2: Stakeholder Map" x="10800" y="4649" width="4400" height="3286">
+    <text id="13:673" name="Maya 2: Stakeholder Map" x="80" y="68" width="1084" height="107" />
+    <text id="13:674" name="Everyone connected to getting hike details to club members." x="80" y="187" width="4240" height="39" />
+    <shape-with-text id="13:675" x="760" y="326" width="2880" height="2880" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="13:678" x="1120" y="686" width="2160" height="2160" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="13:681" x="1480" y="1046" width="1440" height="1440" name="ELLIPSE"></shape-with-text>
+    <shape-with-text id="13:684" x="1840" y="1406" width="720" height="720" name="ELLIPSE"></shape-with-text>
+    <text id="13:687" name="Sets the rules" x="2065" y="396" width="270" height="48" />
+    <text id="13:688" name="Affected by the result" x="1987" y="756" width="426" height="48" />
+    <text id="13:689" name="Does part of the work" x="1989" y="1116" width="422" height="48" />
+    <text id="13:690" name="Has the problem" x="2039.5" y="1476" width="321" height="48" />
+    <sticky id="13:691" x="2080" y="1686" color="STICKY_GREEN" width="240" height="240">Maya, publicity chair</sticky>
+    <sticky id="13:695" x="1540" y="1646" color="STICKY_BLUE" width="240" height="240">Trip chair</sticky>
+    <sticky id="13:699" x="2620" y="1646" color="STICKY_BLUE" width="240" height="240">Treasurer</sticky>
+    <sticky id="13:703" x="2080" y="2186" color="STICKY_BLUE" width="240" height="240">President</sticky>
+    <sticky id="13:707" x="1180" y="1646" color="STICKY_YELLOW" width="240" height="240">Club members</sticky>
+    <sticky id="13:711" x="2980" y="1646" color="STICKY_YELLOW" width="240" height="240">New students</sticky>
+    <sticky id="13:715" x="2080" y="2546" color="STICKY_YELLOW" width="240" height="240">Carpool drivers</sticky>
+    <sticky id="13:719" x="2970.955078125" y="2536.953125" color="STICKY_GRAY_UI3" width="240" height="240">Officer handbook</sticky>
+    <sticky id="13:723" x="1189.044921875" y="2536.953125" color="STICKY_GRAY_UI3" width="240" height="240">Campus club rules</sticky>
+  </section>
+  <section id="13:727" name="Maya 3: Human System Map" x="10800" y="8630" width="4400" height="1186">
+    <text id="13:728" name="Maya 3: Human System Map" x="80" y="68" width="1216" height="107" />
+    <text id="13:729" name="How a hike gets from the Sunday officer meeting to members today." x="80" y="187" width="4240" height="39" />
+    <shape-with-text id="13:730" x="80" y="286" width="460" height="220" name="ROUNDED_RECTANGLE">Trip chair: plans the hike</shape-with-text>
+    <shape-with-text id="13:734" x="836" y="286" width="460" height="220" name="ROUNDED_RECTANGLE">Treasurer: works out the cost</shape-with-text>
+    <connector id="13:754" x="546" y="374.5" connectorStart="13:730" connectorStartCap="NONE" connectorEnd="13:734" connectorEndCap="ARROW_LINES">Trip details in GroupMe</connector>
+    <shape-with-text id="13:738" x="1592" y="286" width="460" height="220" name="ROUNDED_RECTANGLE">Maya: writes posts and the email</shape-with-text>
+    <connector id="13:758" x="1302" y="374.5" connectorStart="13:734" connectorStartCap="NONE" connectorEnd="13:738" connectorEndCap="ARROW_LINES">Cost per person</connector>
+    <shape-with-text id="13:742" x="2348" y="286" width="460" height="220" name="ROUNDED_RECTANGLE">President: reads and approves</shape-with-text>
+    <connector id="13:762" x="2058" y="374.5" connectorStart="13:738" connectorStartCap="NONE" connectorEnd="13:742" connectorEndCap="ARROW_LINES">Drafts in a DM</connector>
+    <shape-with-text id="13:746" x="3104" y="286" width="460" height="220" name="ROUNDED_RECTANGLE">Maya: posts in four places</shape-with-text>
+    <connector id="13:766" x="2814" y="374.5" connectorStart="13:742" connectorStartCap="NONE" connectorEnd="13:746" connectorEndCap="ARROW_LINES">OK or fixes</connector>
+    <shape-with-text id="13:750" x="3860" y="286" width="460" height="220" name="ROUNDED_RECTANGLE">Members: read and sign up</shape-with-text>
+    <connector id="13:770" x="3570" y="374.5" connectorStart="13:746" connectorStartCap="NONE" connectorEnd="13:750" connectorEndCap="ARROW_LINES">Posts, email, form</connector>
+    <sticky id="13:774" x="190" y="566" color="STICKY_YELLOW" width="240" height="240">Post 5 days ahead</sticky>
+    <sticky id="13:778" x="946" y="566" color="STICKY_YELLOW" width="240" height="240">Covers gas and fees</sticky>
+    <sticky id="13:782" x="1702" y="566" color="STICKY_YELLOW" width="240" height="240">Signup link every post</sticky>
+    <sticky id="13:786" x="2458" y="566" color="STICKY_YELLOW" width="240" height="240">Nothing posts unapproved</sticky>
+    <sticky id="13:790" x="3214" y="566" color="STICKY_YELLOW" width="240" height="240">Email goes Wednesday</sticky>
+    <sticky id="13:794" x="3970" y="566" color="STICKY_YELLOW" width="240" height="240">Signups close 48 hours before</sticky>
+    <sticky id="13:798" x="80" y="866" color="CUSTOM" width="240" height="240">Details change after posting</sticky>
+    <text id="13:802" name="Where it breaks: the trip chair changes a detail in the officer chat after Maya posts, and she has to fix four places by hand." x="360" y="956" width="2400" height="34" />
+  </section>
+  <section id="13:803" name="Maya 4: Inputs and Sources" x="10800" y="10571" width="4400" height="1072">
+    <text id="13:804" name="Maya 4: Inputs and Sources" x="80" y="68" width="1187" height="107" />
+    <text id="13:805" name="What Maya&#39;s system would need to read, and where each piece comes from today." x="80" y="187" width="4240" height="39" />
+    <table id="13:806" x="80" y="286" tableNumRows="8" tableNumColumns="4" width="4240" height="632">
+      <table-cell id="T13:806;13:0;13:8" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="932.7999877929688" height="79">Input</table-cell>
+      <table-cell id="T13:806;13:0;13:9" x="932.7999877929688" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="1187.199951171875" height="79">Comes from today</table-cell>
+      <table-cell id="T13:806;13:0;13:10" x="2120" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="1272" height="79">How the system gets it</table-cell>
+      <table-cell id="T13:806;13:0;13:11" x="3392" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="848" height="79">Status</table-cell>
+      <table-cell id="T13:806;13:1;13:8" x="0" y="79" tableCellRowIndex="1" tableCellColumnIndex="0" width="932.7999877929688" height="79">Trip details</table-cell>
+      <table-cell id="T13:806;13:1;13:9" x="932.7999877929688" y="79" tableCellRowIndex="1" tableCellColumnIndex="1" width="1187.199951171875" height="79">Officer GroupMe message</table-cell>
+      <table-cell id="T13:806;13:1;13:10" x="2120" y="79" tableCellRowIndex="1" tableCellColumnIndex="2" width="1272" height="79">Maya pastes it in</table-cell>
+      <table-cell id="T13:806;13:1;13:11" x="3392" y="79" tableCellRowIndex="1" tableCellColumnIndex="3" width="848" height="79">Easy to get</table-cell>
+      <table-cell id="T13:806;13:2;13:8" x="0" y="158" tableCellRowIndex="2" tableCellColumnIndex="0" width="932.7999877929688" height="79">Cost</table-cell>
+      <table-cell id="T13:806;13:2;13:9" x="932.7999877929688" y="158" tableCellRowIndex="2" tableCellColumnIndex="1" width="1187.199951171875" height="79">Treasurer&#39;s message</table-cell>
+      <table-cell id="T13:806;13:2;13:10" x="2120" y="158" tableCellRowIndex="2" tableCellColumnIndex="2" width="1272" height="79">Maya pastes it in</table-cell>
+      <table-cell id="T13:806;13:2;13:11" x="3392" y="158" tableCellRowIndex="2" tableCellColumnIndex="3" width="848" height="79">Easy to get</table-cell>
+      <table-cell id="T13:806;13:3;13:8" x="0" y="237" tableCellRowIndex="3" tableCellColumnIndex="0" width="932.7999877929688" height="79">Club voice</table-cell>
+      <table-cell id="T13:806;13:3;13:9" x="932.7999877929688" y="237" tableCellRowIndex="3" tableCellColumnIndex="1" width="1187.199951171875" height="79">Her last 10 posts</table-cell>
+      <table-cell id="T13:806;13:3;13:10" x="2120" y="237" tableCellRowIndex="3" tableCellColumnIndex="2" width="1272" height="79">Copied into a file</table-cell>
+      <table-cell id="T13:806;13:3;13:11" x="3392" y="237" tableCellRowIndex="3" tableCellColumnIndex="3" width="848" height="79">Easy to get</table-cell>
+      <table-cell id="T13:806;13:4;13:8" x="0" y="316" tableCellRowIndex="4" tableCellColumnIndex="0" width="932.7999877929688" height="79">Post rules</table-cell>
+      <table-cell id="T13:806;13:4;13:9" x="932.7999877929688" y="316" tableCellRowIndex="4" tableCellColumnIndex="1" width="1187.199951171875" height="79">Officer handbook</table-cell>
+      <table-cell id="T13:806;13:4;13:10" x="2120" y="316" tableCellRowIndex="4" tableCellColumnIndex="2" width="1272" height="79">Saved as a file</table-cell>
+      <table-cell id="T13:806;13:4;13:11" x="3392" y="316" tableCellRowIndex="4" tableCellColumnIndex="3" width="848" height="79">Easy to get</table-cell>
+      <table-cell id="T13:806;13:5;13:8" x="0" y="395" tableCellRowIndex="5" tableCellColumnIndex="0" width="932.7999877929688" height="79">Signup link</table-cell>
+      <table-cell id="T13:806;13:5;13:9" x="932.7999877929688" y="395" tableCellRowIndex="5" tableCellColumnIndex="1" width="1187.199951171875" height="79">Google Form</table-cell>
+      <table-cell id="T13:806;13:5;13:10" x="2120" y="395" tableCellRowIndex="5" tableCellColumnIndex="2" width="1272" height="79">Maya pastes the link</table-cell>
+      <table-cell id="T13:806;13:5;13:11" x="3392" y="395" tableCellRowIndex="5" tableCellColumnIndex="3" width="848" height="79">Easy to get</table-cell>
+      <table-cell id="T13:806;13:6;13:8" x="0" y="474" tableCellRowIndex="6" tableCellColumnIndex="0" width="932.7999877929688" height="79">Detail changes</table-cell>
+      <table-cell id="T13:806;13:6;13:9" x="932.7999877929688" y="474" tableCellRowIndex="6" tableCellColumnIndex="1" width="1187.199951171875" height="79">Edits in the officer GroupMe</table-cell>
+      <table-cell id="T13:806;13:6;13:10" x="2120" y="474" tableCellRowIndex="6" tableCellColumnIndex="2" width="1272" height="79">Not sure yet</table-cell>
+      <table-cell id="T13:806;13:6;13:11" x="3392" y="474" tableCellRowIndex="6" tableCellColumnIndex="3" width="848" height="79">Needs checking</table-cell>
+      <table-cell id="T13:806;13:7;13:8" x="0" y="553" tableCellRowIndex="7" tableCellColumnIndex="0" width="932.7999877929688" height="79">Posting to Instagram</table-cell>
+      <table-cell id="T13:806;13:7;13:9" x="932.7999877929688" y="553" tableCellRowIndex="7" tableCellColumnIndex="1" width="1187.199951171875" height="79">Maya posts by hand</table-cell>
+      <table-cell id="T13:806;13:7;13:10" x="2120" y="553" tableCellRowIndex="7" tableCellColumnIndex="2" width="1272" height="79">Needs a business account and a developer app</table-cell>
+      <table-cell id="T13:806;13:7;13:11" x="3392" y="553" tableCellRowIndex="7" tableCellColumnIndex="3" width="848" height="79">Can&#39;t get</table-cell>
+    </table>
+    <text id="13:871" name="Because posting to Instagram from code isn&#39;t possible for her, Maya&#39;s first version writes drafts, and she keeps posting by hand." x="80" y="958" width="4240" height="34" />
+  </section>
+  <section id="13:872" name="Maya 5: Iceberg" x="10800" y="12366" width="4400" height="1436">
+    <text id="13:873" name="Maya 5: Iceberg" x="80" y="68" width="682" height="107" />
+    <text id="13:874" name="One member at the wrong meetup spot, and what&#39;s underneath it." x="80" y="187" width="4240" height="39" />
+    <shape-with-text id="13:875" x="455" y="286" width="900" height="220" name="ROUNDED_RECTANGLE">Event</shape-with-text>
+    <sticky id="13:879" x="1850" y="276" color="STICKY_YELLOW" width="240" height="240">A member went to the old meetup spot</sticky>
+    <text id="13:883" name="Water line: everything below is hard to see" x="80" y="518" width="487" height="29" />
+    <shape-with-text id="13:884" x="330" y="566" width="1150" height="220" name="ROUNDED_RECTANGLE">Pattern</shape-with-text>
+    <sticky id="13:888" x="1850" y="556" color="STICKY_YELLOW" width="240" height="240">Details change after posting most weeks</sticky>
+    <shape-with-text id="13:892" x="205" y="846" width="1400" height="220" name="ROUNDED_RECTANGLE">Structure</shape-with-text>
+    <sticky id="13:896" x="1850" y="836" color="STICKY_YELLOW" width="240" height="240">Four copies, each typed by hand</sticky>
+    <shape-with-text id="13:900" x="80" y="1126" width="1650" height="220" name="ROUNDED_RECTANGLE">Mental model</shape-with-text>
+    <sticky id="13:904" x="1850" y="1116" color="STICKY_YELLOW" width="240" height="240">Once it&amp;#39;s posted, it&amp;#39;s done</sticky>
+  </section>
+  <section id="13:908" name="Maya 6: Workflow" x="10800" y="14567" width="4400" height="306">
+    <text id="13:909" name="Maya 6: Workflow" x="80" y="68" width="769" height="107" />
+    <text id="13:910" name="Added when Milestone 2 starts. Maya&#39;s human system map becomes a swimlane flowchart here." x="80" y="187" width="4240" height="39" />
+  </section>
+  <section id="13:911" name="Maya 7: Agent System" x="10800" y="19162" width="4400" height="306">
+    <text id="13:912" name="Maya 7: Agent System" x="80" y="68" width="954" height="107" />
+    <text id="13:913" name="Added when Milestone 2 starts. Each piece of Maya&#39;s human system gets matched to an agent, a skill, an instruction, or a decision she keeps." x="80" y="187" width="4240" height="39" />
+  </section>
+  <text id="13:914" name="Student Example: Maya" x="10800" y="-420" width="1102" height="116" />
+  <text id="13:915" name="What a student&#39;s own board looks like: Maya&#39;s hiking club project, from Assignment 1 onward. It&#39;s made up. Read top to bottom." x="10800" y="-290" width="4400" height="39" />
+</canvas>
+[image] {"type":"image","data":"iVBORw0KGgoAAAANSUhEUgAAAowAAAQACAYAAABrkQhPAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwABt7xJREFUeAHs/Ql0XNd15wvvwlwAqgrEwAkDqYEDAFKyRQ0kpbZledDQiR07bUVK531JJ7aVrNWvX6fTdq9vJc9x8tzrvWXHTncn33uW4+QlHQ+SPMWDRGqwLVkiSMqkbImYSA0kgQInDERVAYWxqr7z36dO4VahABTqFoC6VftHQVV1h3PPPffse/bZ55y9Xa+++ovYX/3VlykUCtGnP/2faM+ePbQUP/vZz2jv3r20bds2yobPfvYv6NKlS/x9z5696v9R+rf/9rdp+/Ztif1/+Zd/nnTO17/+Dbrzzjto9+7dKo8T9Od//hf05S9/kXIB0vvK
