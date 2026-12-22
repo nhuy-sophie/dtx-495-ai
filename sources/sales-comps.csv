@@ -1,0 +1,26 @@
+Comp ID,Source,Sale Date,Address,City,Size,Size Type,Price,$/SF,Stake,Portfolio Sale
+C01,Broker A,2026-02-12,1200 Alder Park Dr,Eastvale,84000,SF,9240000,110.00,100%,N
+C02,County Records,2026-03-05,455 Birch Industrial Way,Eastvale,120000,SF,13800000,115.00,100%,N
+C03,Broker A,2026-03-27,77 Cedar Logistics Ct,Northgate,65000,SF,7800000,120.00,100%,N
+C04,Buyer Interview,2026-04-18,910 Dunmore Rd,Northgate,150000,SF,16500000,110.00,100%,N
+C05,County Records,2026-05-09,32 Elm Freight Ln,Southfield,98000,SF,11270000,115.00,100%,N
+C06,Broker A,2026-06-21,2400 Fairmont Blvd,Southfield,72000,SF,8280000,115.00,100%,N
+C07,County Records,2026-07-14,615 Granite Pkwy,Westbrook,110000,SF,12100000,110.00,100%,N
+C08,Buyer Interview,2026-08-02,88 Harbor Industrial Dr,Westbrook,56000,SF,6720000,120.00,100%,N
+C09,Broker A,2026-09-16,1500 Ironwood Ave,Eastvale,135000,SF,15525000,115.00,100%,N
+C10,County Records,2026-10-29,301 Juniper Commerce Ct,Northgate,90000,SF,10350000,115.00,100%,N
+C11,Broker A,2026-06-03,"Portfolio: 3 bldgs, Kestrel Park",Southfield,210000,SF,23100000,110.00,100%,Y
+C12,County Records,2026-11-05,46 Larch Distribution Rd,Westbrook,80000,SF,9200000,115.00,50%,N
+C13,Broker A,2026-07-30,700 Maple Yard Rd,Eastvale,18,Units,2340000,130000.00,100%,N
+C14,County Records,2026-08-19,23 Nettle Way,Northgate,100000,SF,11000000,113.30,100%,N
+C15,Buyer Interview,2026-09-08,950 Oakridge Ct,Southfield,70000,SF,8050000,116.40,100%,N
+C16,Broker A,2026-10-11,18 Pinecrest Dr,Westbrook,64000,SF,7360000,0.00,100%,N
+C17,County Records,2026-05-22,"Portfolio: 2 bldgs, Quarry Rd",Eastvale,140000,SF,,,100%,Y
+C18,,2026-09-24,360 Redwood Industrial Blvd,Northgate,88000,SF,10120000,115.00,100%,N
+C19,Broker A,2026-10-02,12 Sycamore Ct,Southfield,76000,SF,8740000,115.00,n/a,N
+C20,County Records,2025-03-14,540 Timber Rd,Westbrook,95000,SF,10925000,115.00,100%,N
+C21,Buyer Interview,2027-02-01,75 Upland Ave,Eastvale,60000,SF,6900000,115.00,100%,N
+C22,Broker A,2026-08-27,3300 Vista Logistics Dr,Northgate,50000,SF,10500000,210.00,100%,N
+C23,County Records,2026-09-30,205 Willow Flats Rd,Southfield,130000,SF,6240000,48.00,100%,N
+C24,Broker A,2026-11-12,64 Yarrow Industrial Pl,Westbrook,92000,SF,10580000,115.40,100%,N
+C25,Buyer Interview,2026-04-02,990 Zephyr Park Ln,Eastvale,100000,SF,11500000,115.00,100%,N

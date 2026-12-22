@@ -1,0 +1,9 @@
+# Settings for comp-screener and comp-auditor. The analyst edits a copy before each run.
+version: "1.0"
+required_fields: [Source, Sale Date, Address, Price, Size, $/SF, Stake]
+stake_percent: 100
+size_type: SF
+price_per_sf_tolerance_percent: 1   # red if $/SF differs from price / size by this much or more
+outlier_high_multiple: 1.5          # yellow if $/SF is above this x the list median
+outlier_low_multiple: 0.6           # yellow if $/SF is below this x the list median
+max_age_months: 12                  # yellow if the sale date is older than this, or in the future
